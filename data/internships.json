@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T09:04:30.377131+00:00",
+  "generated_at": "2026-11-28T19:24:03.894397+00:00",
   "as_of_date": "2026-11-28",
-  "total": 367,
-  "open_count": 355,
+  "total": 369,
+  "open_count": 357,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 348,
+    "Rolling": 350,
     "TBD": 7
   },
   "opportunities": [
@@ -4779,6 +4779,32 @@
       "Application Link": "https://jobs.ashbyhq.com/pika/e135acb1-2a0b-47b4-81b2-3cb0f787657a",
       "Status": "Rolling",
       "Source": "Live: Ashby"
+    },
+    {
+      "Organization": "ARCHIVE GmbH",
+      "Role/Title": "Founder's Associate - Internship or Working Student  (m/w/d)",
+      "Industry": "Business Operations",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-28",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Wehrtyou",
+      "Role/Title": "Data Scientist Intern - 2027",
+      "Industry": "Data",
+      "Location": "London",
+      "Country": "UK",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-28",
+      "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/data-scientist-intern-2027-london-61925",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
     }
   ]
 }

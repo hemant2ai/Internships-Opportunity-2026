@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
-- **Total Tracked:** 367 opportunities across **30** regions/countries
-- **Open / Accepting Applications:** 355 (`0` dated active, `348` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 340 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 369 opportunities across **30** regions/countries
+- **Open / Accepting Applications:** 357 (`0` dated active, `350` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 342 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -52,6 +52,7 @@ flowchart LR
 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | Amazon | Operations Manager Intern | USA | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
+| ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Toronto, Ontario , Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) |
 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
@@ -66,9 +67,8 @@ flowchart LR
 | Cohere | Research Internship (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
 | Cohere | Machine Learning Intern/Co-op  (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
 | Coinbase | Acceleration Programs Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363) |
-| Coinbase | Accounting Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 
-*Showing 25 of 355 open listings. Browse & filter all 367 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 357 open listings. Browse & filter all 369 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
