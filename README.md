@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
-- **Total Tracked:** 203 opportunities across **21** regions/countries
-- **Open / Accepting Applications:** 191 (`0` dated active, `184` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 176 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 367 opportunities across **30** regions/countries
+- **Open / Accepting Applications:** 355 (`0` dated active, `348` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 340 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -42,8 +42,18 @@ flowchart LR
 <!-- LIVE_TABLE:START -->
 | Organization | Role | Location | Mode | Deadline | Status | Source | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Airbnb | Brand Marketing Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
+| Airbnb | Communications Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
+| Airbnb | Marketing & CRM Intern, Experiences | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
+| Airbnb | Partnerships Enablement Intern | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8406333?gh_jid=8406333) |
+| Airbnb | Sales Development Intern, Services, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8372325?gh_jid=8372325) |
+| Airbnb | Sales Development Intern, Services, Italy | Milan, Italy | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
+| Airbnb | Sales Development Intern, Services, Spain | Barcelona, Spain | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8372424?gh_jid=8372424) |
+| Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | Amazon | Operations Manager Intern | USA | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
+| Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Toronto, Ontario , Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) |
+| Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
 | Brex | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
@@ -57,18 +67,8 @@ flowchart LR
 | Cohere | Machine Learning Intern/Co-op  (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
 | Coinbase | Acceleration Programs Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363) |
 | Coinbase | Accounting Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
-| Coinbase | Analytics Engineer Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) |
-| Coinbase | Associate Product Manager Intern | Hybrid - San Francisco, CA | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
-| Coinbase | Business Controller Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366) |
-| Coinbase | Credit Risk Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175369?gh_jid=8175369) |
-| Coinbase | Employee and Workplace Experience Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429) |
-| Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
-| Coinbase | Institutional Operations Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
-| Coinbase | Internal Audit Analytics Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238) |
-| Coinbase | Internal Audit Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
-| Coinbase | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
 
-*Showing 25 of 191 open listings. Browse & filter all 203 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 355 open listings. Browse & filter all 367 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

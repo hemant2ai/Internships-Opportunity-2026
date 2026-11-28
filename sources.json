@@ -7,13 +7,31 @@
     { "slug": "duolingo", "organization": "Duolingo", "industry": "EdTech / AI" },
     { "slug": "scaleai", "organization": "Scale AI", "industry": "AI / Machine Learning" },
     { "slug": "groww", "organization": "Groww", "industry": "Fintech (India)" },
+    { "slug": "druva", "organization": "Druva", "industry": "Cloud / Data Protection" },
+    { "slug": "inmobi", "organization": "InMobi", "industry": "AdTech / Mobile (India)" },
     { "slug": "coinbase", "organization": "Coinbase", "industry": "Crypto / Fintech" },
     { "slug": "robinhood", "organization": "Robinhood", "industry": "Fintech" },
     { "slug": "brex", "organization": "Brex", "industry": "Fintech / Software" },
-    { "slug": "pinterest", "organization": "Pinterest", "industry": "Consumer Tech / AI" }
+    { "slug": "pinterest", "organization": "Pinterest", "industry": "Consumer Tech / AI" },
+    { "slug": "datadog", "organization": "Datadog", "industry": "Cloud Monitoring / SaaS" },
+    { "slug": "mongodb", "organization": "MongoDB", "industry": "Databases / Cloud" },
+    { "slug": "xai", "organization": "xAI", "industry": "Frontier AI" },
+    { "slug": "anthropic", "organization": "Anthropic", "industry": "AI Safety & Research" },
+    { "slug": "waymo", "organization": "Waymo", "industry": "Autonomous Vehicles / AI" },
+    { "slug": "nuro", "organization": "Nuro", "industry": "Robotics / Autonomous Delivery" },
+    { "slug": "lucidmotors", "organization": "Lucid Motors", "industry": "EV / Embedded Engineering" },
+    { "slug": "imc", "organization": "IMC Trading", "industry": "Quant Finance / Trading" },
+    { "slug": "janestreet", "organization": "Jane Street", "industry": "Quant Finance / Trading" },
+    { "slug": "lyft", "organization": "Lyft", "industry": "Mobility / Software" },
+    { "slug": "airbnb", "organization": "Airbnb", "industry": "Travel Tech / Software" },
+    { "slug": "block", "organization": "Block", "industry": "Fintech / Payments" },
+    { "slug": "gitlab", "organization": "GitLab", "industry": "DevSecOps / Remote" },
+    { "slug": "canonical", "organization": "Canonical", "industry": "Open Source / Linux" },
+    { "slug": "zscaler", "organization": "Zscaler", "industry": "Cloud Security" }
   ],
   "lever_boards": [
     { "slug": "palantir", "organization": "Palantir", "industry": "Enterprise Data & AI" },
+    { "slug": "zoox", "organization": "Zoox", "industry": "Autonomous Vehicles / Robotics" },
     { "slug": "spotify", "organization": "Spotify", "industry": "Consumer Tech / Audio" }
   ],
   "ashby_boards": [
@@ -21,13 +39,20 @@
     { "slug": "perplexity", "organization": "Perplexity", "industry": "AI Search" },
     { "slug": "ramp", "organization": "Ramp", "industry": "Fintech / Automation" },
     { "slug": "cohere", "organization": "Cohere", "industry": "Enterprise AI" },
+    { "slug": "modal", "organization": "Modal", "industry": "AI Cloud Infrastructure" },
+    { "slug": "pika", "organization": "Pika", "industry": "Generative Video AI" },
     { "slug": "openai", "organization": "OpenAI", "industry": "AI Research & Engineering" },
+    { "slug": "cursor", "organization": "Cursor", "industry": "AI Developer Tools" },
+    { "slug": "elevenlabs", "organization": "ElevenLabs", "industry": "Voice & Audio AI" },
+    { "slug": "supabase", "organization": "Supabase", "industry": "Open Source Backend" },
     { "slug": "linear", "organization": "Linear", "industry": "Developer Tools" },
-    { "slug": "replit", "organization": "Replit", "industry": "AI Developer Tools" }
+    { "slug": "replit", "organization": "Replit", "industry": "AI Developer Tools" },
+    { "slug": "suno", "organization": "Suno", "industry": "Generative Audio AI" },
+    { "slug": "harvey", "organization": "Harvey", "industry": "Legal AI" }
   ],
   "arbeitnow": {
     "enabled": true,
     "url": "https://www.arbeitnow.com/api/job-board-api",
-    "max_items": 25
+    "max_items": 40
   }
 }
