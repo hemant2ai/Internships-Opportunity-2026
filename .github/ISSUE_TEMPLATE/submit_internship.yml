@@ -1,0 +1,64 @@
+name: Submit a 2026 Internship Opportunity
+description: Suggest a verified internship listing to add to the centralized portal.
+title: "[Internship]: <Organization> - <Role>"
+labels: ["internship-submission"]
+body:
+  - type: input
+    id: organization
+    attributes:
+      label: Organization / Company
+      placeholder: e.g. Google, ISRO, Stripe
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Role / Title
+      placeholder: e.g. Software Engineering Intern (Summer 2026)
+    validations:
+      required: true
+  - type: input
+    id: industry
+    attributes:
+      label: Industry / Category
+      placeholder: e.g. Technology, AI / ML, Finance, Research
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: City / Location
+      placeholder: e.g. Bengaluru, New York, Remote
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: e.g. India, USA, Global
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Work Mode
+      options:
+        - Onsite
+        - Hybrid
+        - Remote
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Application Deadline (YYYY-MM-DD, Rolling, or TBD)
+      placeholder: e.g. 2026-12-31 or Rolling
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official Application URL
+      placeholder: https://...
+    validations:
+      required: true

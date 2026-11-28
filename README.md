@@ -1,130 +1,129 @@
-# 🌍 Internships Opportunity 2026
+# 🌍 Internships Opportunity 2026 — Centralized Live Hub
 
-A structured, regularly updated public database of internship opportunities across **India 🇮🇳 and Globally 🌎**.
+[![CI Validation & Tests](https://github.com/hemant2ai/Internships-Opportunity-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/Internships-Opportunity-2026/actions/workflows/ci.yml)
+[![Daily Live Sync](https://github.com/hemant2ai/Internships-Opportunity-2026/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/hemant2ai/Internships-Opportunity-2026/actions/workflows/daily-sync.yml)
 
-This project provides verified, categorized, and deadline-tracked internships across:
+A **centralized, auto-synced platform** where anyone can search, filter, and apply to live 2026 internship opportunities across **India 🇮🇳 and Globally 🌎** — combining verified community listings with automated daily syncs from public company ATS boards.
 
-- 💻 Technology  
-- 🔬 Research  
-- 📊 Finance  
-- 🏛 Government  
-- 🌍 International Development  
-- ⚙ Engineering  
-- 📈 Consulting  
+- **Web Portal (GitHub Pages):** [`https://hemant2ai.github.io/Internships-Opportunity-2026/`](https://hemant2ai.github.io/Internships-Opportunity-2026/)
+- **Master Dataset:** [`Internships.csv`](Internships.csv) & [`data/internships.json`](data/internships.json)
+- **Submit a Listing:** [Open an Internship Issue](https://github.com/hemant2ai/Internships-Opportunity-2026/issues/new/choose)
 
 ---
 
-## 📌 Project Status
+## 📊 Live Snapshot
 
-- **Last Updated:** 16 February 2026  
-- **Version:** v0.1  
-- **Update Frequency:** Weekly  
-
----
-
-# 🇮🇳 India – Internship Opportunities
-
-## 🏢 Top Indian Companies & Government
-
-| Organization | Role | Industry | Location | Mode | Deadline | Apply |
-|--------------|------|----------|----------|------|----------|--------|
-| Digital India Corporation | Technical Intern | Government / IT | New Delhi | Onsite | 2025-12-31 | [Apply Here](https://dic.gov.in) |
-| DRDO (CAIR Bengaluru) | Engineering Research Intern | Defense R&D | Bengaluru | Onsite | 2026-02-28 | [Apply Here](https://www.drdo.gov.in) |
-| ISRO | Research Intern | Aerospace | Various | Onsite | Rolling | [Apply Here](https://www.isro.gov.in) |
-| Ministry of External Affairs | Foreign Policy Intern | Government | New Delhi | Onsite | TBD | [Apply Here](https://internship.mea.gov.in) |
-| NITI Aayog | Policy Intern | Public Policy | Delhi | Hybrid | Rolling | [Apply Here](https://niti.gov.in) |
-| RBI | Research Intern | Finance | Mumbai | Onsite | TBD | [Apply Here](https://rbi.org.in) |
-| SEBI | Legal/Finance Intern | Finance | Mumbai | Onsite | Rolling | [Apply Here](https://sebi.gov.in) |
-| TCS | Engineering Intern | Technology | PAN India | Hybrid | Rolling | [Apply Here](https://www.tcs.com/careers) |
-| Infosys | Systems Intern | Technology | India | Onsite | Rolling | [Apply Here](https://www.infosys.com/careers) |
-| Wipro | Tech Intern | IT Services | India | Hybrid | Rolling | [Apply Here](https://careers.wipro.com) |
+<!-- LIVE_STATS:START -->
+- **Last Synced:** 2026-11-28 (UTC)
+- **Total Tracked:** 96 opportunities across **16** regions/countries
+- **Open / Accepting Applications:** 84 (`0` dated active, `77` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 69 (auto-updated via Greenhouse & Arbeitnow public APIs)
+<!-- LIVE_STATS:END -->
 
 ---
 
-# 🎓 IIT Research Internships (India)
+## 🏗 Centralized System Architecture
 
-| IIT | Program | Field | Location | Mode | Apply |
-|-----|----------|--------|----------|------|--------|
+```mermaid
+flowchart LR
+    A[Curated Community Listings] --> C[updater.py]
+    B[Public ATS & Job Feeds\nsources.json + sync_live.py] --> C
+    C --> D[Internships.csv\nSingle Source of Truth]
+    C --> E[data/internships.json]
+    C --> F[README.md Live Table]
+    D --> G[filter.py & stats.py CLI]
+    E --> H[index.html Interactive Web Portal]
+```
+
+---
+
+## 🔥 Live Open Opportunities (Auto-Updated Preview)
+
+<!-- LIVE_TABLE:START -->
+| Organization | Role | Location | Mode | Deadline | Status | Source | Apply |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Amazon | Operations Manager Intern | USA | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
+| Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
+| Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
+| Cloudflare | Product Manager Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
+| Cloudflare | Product Manager Intern (2027) - Lisbon, PT | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
+| Cloudflare | Product Manager Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
+| Cloudflare | Software Engineer Intern (2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
+| Cloudflare | Software Engineer Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
+| Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
+| Creative Clicks B.V. | Data & BI Intern | Amsterdam, Noord-Holland, Netherlands | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/data-bi-intern-amsterdam-269559) |
+| Databricks | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
+| Databricks | PhD GenAI Research Scientist Intern | San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002) |
+| Databricks | Product Design Intern (2027 Start) | San Francisco, California; Seattle, Washington | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
+| Databricks | Product Management Intern (2027) - Amsterdam | Amsterdam, Netherlands | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
+| Databricks | Product Management Intern (2027) - Belgrade | Belgrade, Serbia | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
+| Databricks | Product Management Intern (2027) - Berlin | Berlin, Germany | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |
+| Databricks | Product Management Intern (Summer 2027) | Bellevue, Washington; Mountain View, California; San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002) |
+| Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
+| Databricks | Software Engineering Intern (2027 Start) - Aarhus | Aarhus, Denmark | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) |
+| Databricks | Software Engineering Intern (2027 Start) - Amsterdam | Amsterdam, Netherlands | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002) |
+| Databricks | Software Engineering Intern (2027 Start) - Belgrade | Belgrade, Serbia | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) |
+| Databricks | Software Engineering Intern (2027 Start) - Berlin | Berlin, Germany | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
+| Databricks | Software Engineering Intern (2027 Start) - London | London, United Kingdom | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) |
+| Doctolib | AI Engineer Intern (x/f/m) - Paris | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709) |
+| Duolingo | AI Research Intern (PhD) | New York, NY; Pittsburgh, PA | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) |
+
+*Showing 25 of 84 open listings. Browse & filter all 96 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+<!-- LIVE_TABLE:END -->
+
+---
+
+## 🚀 Use Locally (Web Portal & CLI)
+
+Zero third-party Python packages are required (standard library only).
+
+```bash
+git clone https://github.com/hemant2ai/Internships-Opportunity-2026.git
+cd Internships-Opportunity-2026
+
+# 1. Sync live postings from public feeds + refresh statuses, JSON, and README
+python updater.py --sync
+
+# 2. Search & filter from the terminal
+python filter.py --country India --status open
+python filter.py --keyword "AI" --mode Remote --sort posted
+
+# 3. View dataset analytics
+python stats.py
+
+# 4. Launch the centralized web portal locally
+python -m http.server 8000
+# Open http://localhost:8000 in your browser
+```
+
+---
+
+## 🎓 Curated India & IIT Research Programs
+
+| IIT / Institute | Program | Field | Location | Mode | Official Portal |
+| --- | --- | --- | --- | --- | --- |
 | IIT Bombay | Summer Research Fellowship | Engineering & Science | Mumbai | Onsite | [Apply Here](https://www.iitb.ac.in) |
 | IIT Delhi | Undergraduate Research Internship | Tech & Policy | Delhi | Onsite | [Apply Here](https://home.iitd.ac.in) |
 | IIT Madras | Research Internship | AI / Robotics | Chennai | Onsite | [Apply Here](https://www.iitm.ac.in) |
 | IIT Kanpur | SURGE Internship | Engineering | Kanpur | Onsite | [Apply Here](https://www.iitk.ac.in) |
 | IIT Kharagpur | Summer Internship | Core Engineering | Kharagpur | Onsite | [Apply Here](https://www.iitkgp.ac.in) |
-| IIT Roorkee | Research Intern | Civil/Mechanical | Roorkee | Onsite | [Apply Here](https://www.iitr.ac.in) |
+| IIT Roorkee | Research Intern | Civil / Mechanical | Roorkee | Onsite | [Apply Here](https://www.iitr.ac.in) |
 | IIT Guwahati | Research Program | Tech & Science | Guwahati | Onsite | [Apply Here](https://www.iitg.ac.in) |
 | IIT Hyderabad | AI Internship | Artificial Intelligence | Hyderabad | Hybrid | [Apply Here](https://www.iith.ac.in) |
 | IIT BHU | Engineering Internship | Engineering | Varanasi | Onsite | [Apply Here](https://www.iitbhu.ac.in) |
 
 ---
 
-# 🌎 Global Internships – 2026
+## 🤝 Contributing & Automation
 
-## 🏢 Big Tech
-
-| Organization | Role | Location | Mode | Deadline | Apply |
-|--------------|------|----------|------|----------|--------|
-| Google | Software Engineering Intern | Global | Onsite | Rolling | [Apply Here](https://careers.google.com) |
-| Microsoft | SWE Intern | USA / Global | Hybrid | Rolling | [Apply Here](https://careers.microsoft.com) |
-| Amazon | Operations Intern | USA | Onsite | Rolling | [Apply Here](https://amazon.jobs) |
-| Meta | Data Science Intern | USA | Hybrid | Rolling | [Apply Here](https://careers.meta.com) |
-| Apple | Hardware Engineering Intern | USA | Onsite | Rolling | [Apply Here](https://jobs.apple.com) |
-| NVIDIA | AI Research Intern | USA | Onsite | Rolling | [Apply Here](https://nvidia.wd5.myworkdayjobs.com) |
-| Intel | Semiconductor Intern | Global | Onsite | Rolling | [Apply Here](https://intel.wd1.myworkdayjobs.com) |
+- **Daily Sync:** `.github/workflows/daily-sync.yml` runs automatically every day at `06:00 UTC` to pull live postings from `sources.json`, expire past deadlines, regenerate `data/internships.json`, and refresh this `README.md`.
+- **PR Validation:** `.github/workflows/ci.yml` verifies schema integrity, valid URLs, and unit tests on every push and pull request.
+- See [CONTRIBUTING.md](CONTRIBUTING.md) to add new opportunities or new public Greenhouse/job feeds in `sources.json`.
 
 ---
 
-# 💰 Finance Internships
+## ⚠ Disclaimer
 
-| Organization | Role | Location | Apply |
-|--------------|------|----------|--------|
-| Goldman Sachs | Summer Analyst | Global | [Apply Here](https://www.goldmansachs.com/careers) |
-| JPMorgan Chase | Analyst Intern | USA | [Apply Here](https://careers.jpmorgan.com) |
-| Morgan Stanley | Investment Banking Intern | Global | [Apply Here](https://www.morganstanley.com/careers) |
-| BlackRock | Analyst Intern | USA | [Apply Here](https://careers.blackrock.com) |
+All links redirect to official company career portals or public job boards. Applicants should verify eligibility, visa rules, and deadlines directly on the official posting.
 
----
-
-# 🌍 International Organizations
-
-| Organization | Role | Location | Apply |
-|--------------|------|----------|--------|
-| United Nations | Policy Intern | New York / Geneva | [Apply Here](https://careers.un.org) |
-| World Bank | Research Intern | Washington DC | [Apply Here](https://www.worldbank.org/en/about/careers) |
-| IMF | Fund Internship Program | USA | [Apply Here](https://www.imf.org/en/About/Recruitment) |
-| World Economic Forum | Early Careers | USA / Europe | [Apply Here](https://www.weforum.org/careers) |
-| European Space Agency | Student Internship | Europe | [Apply Here](https://jobs.esa.int) |
-| NASA | STEM Internship | USA | [Apply Here](https://stemgateway.nasa.gov) |
-
----
-
-# 🔎 How to Use This List
-
-1. Browse tables by region or industry  
-2. Click **Apply Here** to visit official internship portal  
-3. Verify deadline before submitting application  
-4. Apply early  
-
----
-
-# 🤝 Contributing
-
-To contribute:
-
-1. Fork the repository  
-2. Add internship in table format  
-3. Ensure:
-   - Official application link
-   - Correct deadline
-   - No duplicate listing  
-4. Submit Pull Request  
-
----
-
-# ⚠ Disclaimer
-
-All links redirect to official career or internship portals.  
-Applicants must verify eligibility and deadlines independently.
-
----
-
-⭐ If this repository helps you, please consider starring it.
+⭐ **If this centralized hub helps your 2026 internship search, please star the repo and share it!**

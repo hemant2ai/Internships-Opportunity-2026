@@ -1,0 +1,15 @@
+{
+  "greenhouse_boards": [
+    { "slug": "stripe", "organization": "Stripe", "industry": "Fintech / Software" },
+    { "slug": "databricks", "organization": "Databricks", "industry": "Data & AI" },
+    { "slug": "figma", "organization": "Figma", "industry": "Design / Software" },
+    { "slug": "cloudflare", "organization": "Cloudflare", "industry": "Cloud / Security" },
+    { "slug": "duolingo", "organization": "Duolingo", "industry": "EdTech / AI" },
+    { "slug": "scaleai", "organization": "Scale AI", "industry": "AI / Machine Learning" }
+  ],
+  "arbeitnow": {
+    "enabled": true,
+    "url": "https://www.arbeitnow.com/api/job-board-api",
+    "max_items": 25
+  }
+}

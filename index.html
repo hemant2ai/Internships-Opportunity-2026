@@ -1,61 +1,563 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Internships 2026</title>
-<script>
-async function loadData() {
-  const response = await fetch('internships.csv');
-  const text = await response.text();
-  const rows = text.split('\n').slice(1);
-
-  const table = document.getElementById("table");
-
-  rows.forEach(row => {
-    const cols = row.split(',');
-    if(cols.length > 5) {
-      const tr = document.createElement("tr");
-      tr.innerHTML = `
-        <td>${cols[0]}</td>
-        <td>${cols[1]}</td>
-        <td>${cols[3]}</td>
-        <td>${cols[4]}</td>
-        <td><a href="${cols[8]}" target="_blank">Apply</a></td>
-      `;
-      table.appendChild(tr);
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internships Opportunity 2026 — Centralized Live Portal</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a30;
+      --surface-2: #18233f;
+      --border: #25345a;
+      --text: #e9eefc;
+      --muted: #98a8cc;
+      --accent: #4f8cff;
+      --accent-hover: #3b78f0;
+      --green: #22c55e;
+      --blue: #38bdf8;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a78bfa;
     }
-  });
-}
 
-function search() {
-  const input = document.getElementById("search").value.toLowerCase();
-  const rows = document.querySelectorAll("tbody tr");
+    * { box-sizing: border-box; }
 
-  rows.forEach(row => {
-    row.style.display = row.innerText.toLowerCase().includes(input) ? "" : "none";
-  });
-}
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #162447 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
 
-window.onload = loadData;
-</script>
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 680px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover { background: var(--surface-2); border-color: var(--accent); }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .kpi-label {
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .kpi-value {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 2fr repeat(4, minmax(135px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls input { grid-column: 1 / -1; }
+    }
+
+    .controls input,
+    .controls select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .controls input:focus,
+    .controls select:focus { border-color: var(--accent); }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 10px;
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 860px;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      vertical-align: middle;
+    }
+
+    th {
+      background: var(--surface-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      position: sticky;
+      top: 0;
+    }
+
+    tbody tr:hover { background: rgba(79, 140, 255, 0.06); }
+    tbody tr:last-child td { border-bottom: none; }
+
+    .org-name { font-weight: 600; color: #ffffff; }
+    .sub-text { color: var(--muted); font-size: 0.82rem; margin-top: 2px; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-active { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
+    .badge-rolling { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+    .badge-tbd { background: rgba(245, 158, 11, 0.16); color: #fbbf24; }
+    .badge-expired { background: rgba(239, 68, 68, 0.16); color: #f87171; }
+    .badge-live { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
+    .badge-curated { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
+
+    .apply-link {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(79, 140, 255, 0.15);
+      color: #8ab4ff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.84rem;
+      white-space: nowrap;
+    }
+
+    .apply-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Internships Opportunity 2026</h1>
+        <p class="subtitle">
+          A centralized, auto-synced hub of live 2026 &amp; early-career internships across India and globally — powered by verified community entries and public company ATS feeds.
+        </p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="Internships.csv" download>Download CSV</a>
+        <a class="btn" href="https://github.com/hemant2ai/Internships-Opportunity-2026" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a class="btn btn-primary" href="https://github.com/hemant2ai/Internships-Opportunity-2026/issues/new/choose" target="_blank" rel="noopener noreferrer">+ Submit Internship</a>
+      </div>
+    </header>
 
-<h1>Internship Opportunities 2026</h1>
-<input type="text" id="search" onkeyup="search()" placeholder="Search internships...">
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Tracked</div>
+        <div class="kpi-value" id="kpi-total">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Open / Accepting</div>
+        <div class="kpi-value" id="kpi-open">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Live Feed Synced</div>
+        <div class="kpi-value" id="kpi-live">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Countries / Regions</div>
+        <div class="kpi-value" id="kpi-countries">—</div>
+      </div>
+    </section>
 
-<table border="1">
-<thead>
-<tr>
-<th>Organization</th>
-<th>Role</th>
-<th>Location</th>
-<th>Country</th>
-<th>Apply</th>
-</tr>
-</thead>
-<tbody id="table"></tbody>
-</table>
+    <section class="controls" aria-label="Filter internships">
+      <input type="search" id="search" placeholder="Search organization, role, skill, city..." />
+      <select id="status-filter" aria-label="Filter by status">
+        <option value="open">Open (Active + Rolling + TBD)</option>
+        <option value="all">All Statuses</option>
+        <option value="Active">Active (Dated)</option>
+        <option value="Rolling">Rolling</option>
+        <option value="TBD">TBD</option>
+        <option value="Expired">Expired</option>
+      </select>
+      <select id="country-filter" aria-label="Filter by country">
+        <option value="all">All Countries</option>
+      </select>
+      <select id="mode-filter" aria-label="Filter by work mode">
+        <option value="all">All Modes</option>
+        <option value="Onsite">Onsite</option>
+        <option value="Hybrid">Hybrid</option>
+        <option value="Remote">Remote</option>
+      </select>
+      <select id="sort-by" aria-label="Sort opportunities">
+        <option value="deadline">Sort: Soonest Deadline</option>
+        <option value="posted">Sort: Newest Posted</option>
+        <option value="org">Sort: Organization A–Z</option>
+      </select>
+    </section>
 
+    <div class="meta-bar">
+      <span id="result-count">Loading opportunities...</span>
+      <span id="last-updated"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Organization</th>
+            <th>Role / Title</th>
+            <th>Location</th>
+            <th>Mode</th>
+            <th>Deadline</th>
+            <th>Status</th>
+            <th>Source</th>
+            <th>Apply</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+      <div id="empty-state" class="empty-state" hidden>
+        No internships matched your current filters. Try switching Status to "All Statuses" or clearing the search box.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const OPEN_STATUSES = new Set(["Active", "Rolling", "TBD"]);
+    let allRows = [];
+
+    // RFC-4180 CSV parser so quoted commas like "Washington, DC" never break columns.
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let field = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            field += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            field += ch;
+          }
+        } else if (ch === '"') {
+          inQuotes = true;
+        } else if (ch === ",") {
+          row.push(field);
+          field = "";
+        } else if (ch === "\n" || ch === "\r") {
+          if (ch === "\r" && next === "\n") i++;
+          row.push(field);
+          if (row.some(cell => cell.trim() !== "")) rows.push(row);
+          row = [];
+          field = "";
+        } else {
+          field += ch;
+        }
+      }
+      if (field.length > 0 || row.length > 0) {
+        row.push(field);
+        if (row.some(cell => cell.trim() !== "")) rows.push(row);
+      }
+
+      if (rows.length < 2) return [];
+      const headers = rows[0].map(h => h.trim());
+      return rows.slice(1).map(cols => {
+        const obj = {};
+        headers.forEach((h, idx) => { obj[h] = (cols[idx] || "").trim(); });
+        return obj;
+      });
+    }
+
+    function computeFallbackStatus(deadline) {
+      const d = (deadline || "").trim();
+      if (!d || d.toUpperCase() === "TBD") return "TBD";
+      if (d.toLowerCase() === "rolling") return "Rolling";
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return "Unknown";
+      const today = new Date().toISOString().slice(0, 10);
+      return d < today ? "Expired" : "Active";
+    }
+
+    function normalizeRow(row) {
+      const deadline = (row["Deadline"] || "").trim();
+      return {
+        organization: row["Organization"] || "",
+        role: row["Role/Title"] || "",
+        industry: row["Industry"] || "",
+        location: row["Location"] || "",
+        country: row["Country"] || "",
+        mode: row["Mode"] || "",
+        deadline,
+        posted: row["Posted Date"] || "",
+        link: row["Application Link"] || "",
+        status: row["Status"] || computeFallbackStatus(deadline),
+        source: row["Source"] || "Curated"
+      };
+    }
+
+    async function loadDataset() {
+      try {
+        const jsonResp = await fetch("data/internships.json", { cache: "no-store" });
+        if (jsonResp.ok) {
+          const payload = await jsonResp.json();
+          if (payload.as_of_date) {
+            document.getElementById("last-updated").textContent = `Last synced: ${payload.as_of_date}`;
+          }
+          return (payload.opportunities || []).map(normalizeRow);
+        }
+      } catch (_) {
+        // Fall back to Internships.csv below.
+      }
+
+      const csvResp = await fetch("Internships.csv", { cache: "no-store" });
+      const csvText = await csvResp.text();
+      return parseCSV(csvText).map(normalizeRow);
+    }
+
+    function populateFilters(rows) {
+      const countrySelect = document.getElementById("country-filter");
+      const countries = [...new Set(rows.map(r => r.country).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      countries.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        countrySelect.appendChild(opt);
+      });
+
+      const openCount = rows.filter(r => OPEN_STATUSES.has(r.status)).length;
+      const liveCount = rows.filter(r => r.source.startsWith("Live:")).length;
+      document.getElementById("kpi-total").textContent = String(rows.length);
+      document.getElementById("kpi-open").textContent = String(openCount);
+      document.getElementById("kpi-live").textContent = String(liveCount);
+      document.getElementById("kpi-countries").textContent = String(countries.length);
+    }
+
+    function statusBadgeClass(status) {
+      const s = status.toLowerCase();
+      if (s === "active") return "badge badge-active";
+      if (s === "rolling") return "badge badge-rolling";
+      if (s === "tbd") return "badge badge-tbd";
+      return "badge badge-expired";
+    }
+
+    function renderTable() {
+      const query = document.getElementById("search").value.trim().toLowerCase();
+      const statusVal = document.getElementById("status-filter").value;
+      const countryVal = document.getElementById("country-filter").value;
+      const modeVal = document.getElementById("mode-filter").value;
+      const sortVal = document.getElementById("sort-by").value;
+
+      let filtered = allRows.filter(r => {
+        if (statusVal === "open" && !OPEN_STATUSES.has(r.status)) return false;
+        if (statusVal !== "open" && statusVal !== "all" && r.status !== statusVal) return false;
+        if (countryVal !== "all" && r.country !== countryVal) return false;
+        if (modeVal !== "all" && !r.mode.toLowerCase().includes(modeVal.toLowerCase())) return false;
+        if (query) {
+          const hay = `${r.organization} ${r.role} ${r.industry} ${r.location} ${r.country} ${r.source}`.toLowerCase();
+          if (!hay.includes(query)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortVal === "org") return a.organization.localeCompare(b.organization);
+        if (sortVal === "posted") return (b.posted || "").localeCompare(a.posted || "");
+        const da = /^\d{4}-\d{2}-\d{2}$/.test(a.deadline) ? `0-${a.deadline}` : (a.deadline.toLowerCase() === "rolling" ? "1-rolling" : "2-tbd");
+        const db = /^\d{4}-\d{2}-\d{2}$/.test(b.deadline) ? `0-${b.deadline}` : (b.deadline.toLowerCase() === "rolling" ? "1-rolling" : "2-tbd");
+        return da.localeCompare(db) || a.organization.localeCompare(b.organization);
+      });
+
+      const tbody = document.getElementById("table-body");
+      tbody.innerHTML = "";
+      document.getElementById("empty-state").hidden = filtered.length > 0;
+      document.getElementById("result-count").textContent = `Showing ${filtered.length} of ${allRows.length} opportunities`;
+
+      for (const r of filtered) {
+        const tr = document.createElement("tr");
+
+        const tdOrg = document.createElement("td");
+        const orgDiv = document.createElement("div");
+        orgDiv.className = "org-name";
+        orgDiv.textContent = r.organization;
+        const indDiv = document.createElement("div");
+        indDiv.className = "sub-text";
+        indDiv.textContent = r.industry;
+        tdOrg.append(orgDiv, indDiv);
+
+        const tdRole = document.createElement("td");
+        tdRole.textContent = r.role;
+
+        const tdLoc = document.createElement("td");
+        const locDiv = document.createElement("div");
+        locDiv.textContent = r.location;
+        const countryDiv = document.createElement("div");
+        countryDiv.className = "sub-text";
+        countryDiv.textContent = r.country;
+        tdLoc.append(locDiv, countryDiv);
+
+        const tdMode = document.createElement("td");
+        tdMode.textContent = r.mode || "—";
+
+        const tdDeadline = document.createElement("td");
+        tdDeadline.textContent = r.deadline || "TBD";
+
+        const tdStatus = document.createElement("td");
+        const statusSpan = document.createElement("span");
+        statusSpan.className = statusBadgeClass(r.status);
+        statusSpan.textContent = r.status;
+        tdStatus.appendChild(statusSpan);
+
+        const tdSource = document.createElement("td");
+        const srcSpan = document.createElement("span");
+        srcSpan.className = r.source.startsWith("Live:") ? "badge badge-live" : "badge badge-curated";
+        srcSpan.textContent = r.source.replace("Live: ", "");
+        tdSource.appendChild(srcSpan);
+
+        const tdApply = document.createElement("td");
+        if (/^https?:\/\//i.test(r.link)) {
+          const a = document.createElement("a");
+          a.className = "apply-link";
+          a.href = r.link;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = "Apply ↗";
+          tdApply.appendChild(a);
+        } else {
+          tdApply.textContent = "—";
+        }
+
+        tr.append(tdOrg, tdRole, tdLoc, tdMode, tdDeadline, tdStatus, tdSource, tdApply);
+        tbody.appendChild(tr);
+      }
+    }
+
+    async function init() {
+      try {
+        allRows = await loadDataset();
+        populateFilters(allRows);
+        renderTable();
+      } catch (err) {
+        document.getElementById("result-count").textContent = "Failed to load dataset.";
+        console.error(err);
+      }
+
+      ["search", "status-filter", "country-filter", "mode-filter", "sort-by"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderTable);
+        document.getElementById(id).addEventListener("change", renderTable);
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", init);
+  </script>
 </body>
 </html>

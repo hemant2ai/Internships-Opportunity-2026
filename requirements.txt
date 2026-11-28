@@ -1,1 +1,2 @@
-pandas
+# Core pipeline (updater.py, sync_live.py, filter.py, stats.py) uses Python's standard library.
+# No third-party packages are required.
