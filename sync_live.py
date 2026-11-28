@@ -54,7 +54,13 @@ def infer_country(location: str) -> str:
     return loc.split(",")[-1].strip() or "Global"
 
 
-def infer_mode(location: str, remote_flag: bool = False) -> str:
+def infer_mode(location: str, remote_flag: bool = False, workplace_type: str = "") -> str:
+    """Infer work mode (Remote / Hybrid / Onsite) from explicit metadata or location text."""
+    wp = workplace_type.strip().lower()
+    if wp in {"hybrid", "remote", "onsite"}:
+        return wp.capitalize()
+    if wp == "on-site":
+        return "Onsite"
     lower = location.lower()
     if remote_flag or "remote" in lower:
         return "Remote"
@@ -63,9 +69,12 @@ def infer_mode(location: str, remote_flag: bool = False) -> str:
     return "Onsite"
 
 
-def _parse_iso_date(value: str | int | None) -> str:
+def _parse_iso_date(value: str | int | float | None) -> str:
     if isinstance(value, (int, float)):
-        return datetime.fromtimestamp(value, tz=timezone.utc).strftime("%Y-%m-%d")
+        ts = float(value)
+        if ts > 1e11:  # Millisecond epoch (e.g. Lever createdAt)
+            ts /= 1000.0
+        return datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
     if isinstance(value, str) and value.strip():
         match = re.match(r"(\d{4}-\d{2}-\d{2})", value.strip())
         if match:
@@ -106,6 +115,90 @@ def fetch_greenhouse_board(board: dict[str, str], fetch_fn: Any = _fetch_json) -
                 "Application Link": apply_url,
                 "Status": "Rolling",
                 "Source": "Live: Greenhouse",
+            }
+        )
+    return results
+
+
+def fetch_lever_board(board: dict[str, str], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    """Fetch matching internship postings from a public Lever board."""
+    slug = board["slug"]
+    org = board.get("organization") or slug.title()
+    industry = board.get("industry") or "Technology"
+    url = f"https://api.lever.co/v0/postings/{slug}?mode=json"
+    data = fetch_fn(url)
+    jobs = data if isinstance(data, list) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs:
+        if not isinstance(job, dict):
+            continue
+        title = str(job.get("text") or "").strip()
+        apply_url = str(job.get("hostedUrl") or job.get("applyUrl") or "").strip()
+        if not title or not apply_url.startswith(("http://", "https://")):
+            continue
+        if not INTERN_TITLE_PATTERN.search(title):
+            continue
+        categories = job.get("categories") or {}
+        location = str(categories.get("location") or "Global").strip() if isinstance(categories, dict) else "Global"
+        workplace_type = str(job.get("workplaceType") or "")
+        posted = _parse_iso_date(job.get("createdAt"))
+        results.append(
+            {
+                "Organization": org,
+                "Role/Title": title,
+                "Industry": industry,
+                "Location": location,
+                "Country": infer_country(location),
+                "Mode": infer_mode(location, workplace_type=workplace_type),
+                "Deadline": "Rolling",
+                "Posted Date": posted,
+                "Application Link": apply_url,
+                "Status": "Rolling",
+                "Source": "Live: Lever",
+            }
+        )
+    return results
+
+
+def fetch_ashby_board(board: dict[str, str], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    """Fetch matching internship postings from a public Ashby job board."""
+    slug = board["slug"]
+    org = board.get("organization") or slug.title()
+    industry = board.get("industry") or "Technology"
+    url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
+    data = fetch_fn(url)
+    jobs = data.get("jobs", []) if isinstance(data, dict) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs:
+        if not isinstance(job, dict):
+            continue
+        if job.get("isListed") is False:
+            continue
+        title = str(job.get("title") or "").strip()
+        apply_url = str(job.get("jobUrl") or job.get("applyUrl") or "").strip()
+        if not title or not apply_url.startswith(("http://", "https://")):
+            continue
+        if not INTERN_TITLE_PATTERN.search(title):
+            continue
+        location = str(job.get("location") or "Global").strip()
+        workplace_type = str(job.get("workplaceType") or "")
+        remote_flag = bool(job.get("isRemote", False))
+        posted = _parse_iso_date(job.get("publishedAt"))
+        results.append(
+            {
+                "Organization": org,
+                "Role/Title": title,
+                "Industry": industry,
+                "Location": location,
+                "Country": infer_country(location),
+                "Mode": infer_mode(location, remote_flag=remote_flag, workplace_type=workplace_type),
+                "Deadline": "Rolling",
+                "Posted Date": posted,
+                "Application Link": apply_url,
+                "Status": "Rolling",
+                "Source": "Live: Ashby",
             }
         )
     return results
@@ -179,11 +272,17 @@ def sync_live_opportunities(
     warnings: list[str] = []
 
     candidates: list[dict[str, str]] = []
-    for board in config.get("greenhouse_boards", []):
-        try:
-            candidates.extend(fetch_greenhouse_board(board, fetch_fn=fetch_fn))
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
-            warnings.append(f"Greenhouse ({board.get('slug')}): {exc}")
+    connectors = (
+        ("greenhouse_boards", "Greenhouse", fetch_greenhouse_board),
+        ("lever_boards", "Lever", fetch_lever_board),
+        ("ashby_boards", "Ashby", fetch_ashby_board),
+    )
+    for config_key, label, fetcher in connectors:
+        for board in config.get(config_key, []):
+            try:
+                candidates.extend(fetcher(board, fetch_fn=fetch_fn))
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
+                warnings.append(f"{label} ({board.get('slug')}): {exc}")
 
     if "arbeitnow" in config:
         try:

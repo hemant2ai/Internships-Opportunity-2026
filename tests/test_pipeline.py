@@ -129,13 +129,19 @@ class TestLiveSync(unittest.TestCase):
                         "greenhouse_boards": [
                             {"slug": "stripe", "organization": "Stripe", "industry": "Fintech"}
                         ],
+                        "lever_boards": [
+                            {"slug": "palantir", "organization": "Palantir", "industry": "Data & AI"}
+                        ],
+                        "ashby_boards": [
+                            {"slug": "perplexity", "organization": "Perplexity", "industry": "AI Search"}
+                        ],
                         "arbeitnow": {"enabled": True, "url": "https://arbeitnow.test/api", "max_items": 10},
                     }
                 ),
                 encoding="utf-8",
             )
 
-            def fake_fetch(url: str) -> dict[str, object]:
+            def fake_fetch(url: str) -> object:
                 if "greenhouse" in url:
                     return {
                         "jobs": [
@@ -149,6 +155,36 @@ class TestLiveSync(unittest.TestCase):
                                 "title": "Backend Engineer, Internationalisation",
                                 "absolute_url": "https://stripe.com/jobs/2",
                                 "location": {"name": "Dublin, Ireland"},
+                            },
+                        ]
+                    }
+                if "lever" in url:
+                    return [
+                        {
+                            "text": "Deployment Strategist, Internship",
+                            "hostedUrl": "https://jobs.lever.co/palantir/123",
+                            "categories": {"location": "London, UK"},
+                            "workplaceType": "hybrid",
+                            "createdAt": 1786469891368,
+                        }
+                    ]
+                if "ashbyhq" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "title": "Search ML Engineer Intern",
+                                "jobUrl": "https://jobs.ashbyhq.com/Perplexity/456",
+                                "location": "San Francisco, CA",
+                                "workplaceType": "Hybrid",
+                                "isRemote": True,
+                                "isListed": True,
+                                "publishedAt": "2026-11-25T10:00:00Z",
+                            },
+                            {
+                                "title": "Hidden Intern Role",
+                                "jobUrl": "https://jobs.ashbyhq.com/Perplexity/999",
+                                "location": "San Francisco, CA",
+                                "isListed": False,
                             },
                         ]
                     }
@@ -177,10 +213,16 @@ class TestLiveSync(unittest.TestCase):
             ]
             merged, added, warnings = sync_live_opportunities(existing, sources_path, fetch_fn=fake_fetch)
             self.assertEqual(warnings, [])
-            self.assertEqual(added, 1)
-            self.assertEqual(len(merged), 2)
-            self.assertEqual(merged[1]["Country"], "Germany")
-            self.assertEqual(merged[1]["Mode"], "Remote")
+            self.assertEqual(added, 3)
+            self.assertEqual(len(merged), 4)
+            self.assertEqual(merged[1]["Source"], "Live: Lever")
+            self.assertEqual(merged[1]["Country"], "UK")
+            self.assertEqual(merged[1]["Mode"], "Hybrid")
+            self.assertEqual(merged[2]["Source"], "Live: Ashby")
+            self.assertEqual(merged[2]["Country"], "USA")
+            self.assertEqual(merged[2]["Mode"], "Hybrid")
+            self.assertEqual(merged[3]["Country"], "Germany")
+            self.assertEqual(merged[3]["Mode"], "Remote")
             self.assertEqual(infer_country("Bengaluru, India"), "India")
             self.assertEqual(infer_mode("Hybrid - London"), "Hybrid")
 

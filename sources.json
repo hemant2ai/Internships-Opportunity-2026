@@ -5,7 +5,25 @@
     { "slug": "figma", "organization": "Figma", "industry": "Design / Software" },
     { "slug": "cloudflare", "organization": "Cloudflare", "industry": "Cloud / Security" },
     { "slug": "duolingo", "organization": "Duolingo", "industry": "EdTech / AI" },
-    { "slug": "scaleai", "organization": "Scale AI", "industry": "AI / Machine Learning" }
+    { "slug": "scaleai", "organization": "Scale AI", "industry": "AI / Machine Learning" },
+    { "slug": "groww", "organization": "Groww", "industry": "Fintech (India)" },
+    { "slug": "coinbase", "organization": "Coinbase", "industry": "Crypto / Fintech" },
+    { "slug": "robinhood", "organization": "Robinhood", "industry": "Fintech" },
+    { "slug": "brex", "organization": "Brex", "industry": "Fintech / Software" },
+    { "slug": "pinterest", "organization": "Pinterest", "industry": "Consumer Tech / AI" }
+  ],
+  "lever_boards": [
+    { "slug": "palantir", "organization": "Palantir", "industry": "Enterprise Data & AI" },
+    { "slug": "spotify", "organization": "Spotify", "industry": "Consumer Tech / Audio" }
+  ],
+  "ashby_boards": [
+    { "slug": "notion", "organization": "Notion", "industry": "Productivity / Software" },
+    { "slug": "perplexity", "organization": "Perplexity", "industry": "AI Search" },
+    { "slug": "ramp", "organization": "Ramp", "industry": "Fintech / Automation" },
+    { "slug": "cohere", "organization": "Cohere", "industry": "Enterprise AI" },
+    { "slug": "openai", "organization": "OpenAI", "industry": "AI Research & Engineering" },
+    { "slug": "linear", "organization": "Linear", "industry": "Developer Tools" },
+    { "slug": "replit", "organization": "Replit", "industry": "AI Developer Tools" }
   ],
   "arbeitnow": {
     "enabled": true,

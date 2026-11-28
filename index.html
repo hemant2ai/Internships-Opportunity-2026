@@ -15,10 +15,7 @@
       --accent: #4f8cff;
       --accent-hover: #3b78f0;
       --green: #22c55e;
-      --blue: #38bdf8;
       --amber: #f59e0b;
-      --red: #ef4444;
-      --purple: #a78bfa;
     }
 
     * { box-sizing: border-box; }
@@ -33,7 +30,7 @@
     }
 
     .container {
-      max-width: 1240px;
+      max-width: 1280px;
       margin: 0 auto;
       padding: 28px 20px 64px;
     }
@@ -94,7 +91,7 @@
 
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 14px;
       margin-bottom: 20px;
     }
@@ -108,13 +105,13 @@
 
     .kpi-label {
       color: var(--muted);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
 
     .kpi-value {
-      font-size: 1.65rem;
+      font-size: 1.6rem;
       font-weight: 700;
       margin-top: 4px;
     }
@@ -125,14 +122,18 @@
       border-radius: 14px;
       padding: 14px;
       display: grid;
-      grid-template-columns: 2fr repeat(4, minmax(135px, 1fr));
+      grid-template-columns: 2fr repeat(6, minmax(120px, 1fr));
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    @media (max-width: 960px) {
-      .controls { grid-template-columns: 1fr 1fr; }
+    @media (max-width: 1120px) {
+      .controls { grid-template-columns: repeat(3, 1fr); }
       .controls input { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 640px) {
+      .controls { grid-template-columns: 1fr 1fr; }
     }
 
     .controls input,
@@ -143,7 +144,7 @@
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       outline: none;
     }
 
@@ -155,10 +156,23 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       color: var(--muted);
       font-size: 0.88rem;
       margin-bottom: 10px;
+    }
+
+    .meta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      border-radius: 8px;
     }
 
     .table-wrap {
@@ -171,14 +185,14 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 860px;
+      min-width: 980px;
     }
 
     th, td {
       padding: 12px 14px;
       text-align: left;
       border-bottom: 1px solid var(--border);
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       vertical-align: middle;
     }
 
@@ -186,7 +200,7 @@
       background: var(--surface-2);
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       position: sticky;
@@ -197,13 +211,20 @@
     tbody tr:last-child td { border-bottom: none; }
 
     .org-name { font-weight: 600; color: #ffffff; }
-    .sub-text { color: var(--muted); font-size: 0.82rem; margin-top: 2px; }
+    .sub-text { color: var(--muted); font-size: 0.81rem; margin-top: 2px; }
+
+    .role-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
 
     .badge {
       display: inline-block;
       padding: 3px 9px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 600;
       white-space: nowrap;
     }
@@ -214,6 +235,28 @@
     .badge-expired { background: rgba(239, 68, 68, 0.16); color: #f87171; }
     .badge-live { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
     .badge-curated { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
+    .badge-new { background: rgba(16, 185, 129, 0.22); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.35); }
+
+    .track-group {
+      display: inline-flex;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .track-btn {
+      padding: 4px 8px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      font-size: 0.77rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .track-btn:hover { border-color: var(--accent); color: var(--text); }
+    .track-btn.saved { background: rgba(245, 158, 11, 0.18); border-color: rgba(245, 158, 11, 0.45); color: #fbbf24; }
+    .track-btn.applied { background: rgba(34, 197, 94, 0.18); border-color: rgba(34, 197, 94, 0.45); color: #4ade80; }
 
     .apply-link {
       display: inline-block;
@@ -245,7 +288,7 @@
       <div>
         <h1>Internships Opportunity 2026</h1>
         <p class="subtitle">
-          A centralized, auto-synced hub of live 2026 &amp; early-career internships across India and globally — powered by verified community entries and public company ATS feeds.
+          A centralized, auto-synced hub of live 2026 &amp; early-career internships across India and globally — powered by verified community entries and public Greenhouse, Lever, Ashby &amp; Arbeitnow feeds.
         </p>
       </div>
       <div class="header-actions">
@@ -272,10 +315,14 @@
         <div class="kpi-label">Countries / Regions</div>
         <div class="kpi-value" id="kpi-countries">—</div>
       </div>
+      <div class="kpi-card">
+        <div class="kpi-label">My Tracker (Saved / Applied)</div>
+        <div class="kpi-value" id="kpi-tracker">0 / 0</div>
+      </div>
     </section>
 
     <section class="controls" aria-label="Filter internships">
-      <input type="search" id="search" placeholder="Search organization, role, skill, city..." />
+      <input type="search" id="search" placeholder="Search organization, role, industry, city..." />
       <select id="status-filter" aria-label="Filter by status">
         <option value="open">Open (Active + Rolling + TBD)</option>
         <option value="all">All Statuses</option>
@@ -293,6 +340,21 @@
         <option value="Hybrid">Hybrid</option>
         <option value="Remote">Remote</option>
       </select>
+      <select id="source-filter" aria-label="Filter by source">
+        <option value="all">All Sources</option>
+        <option value="live">Live Feeds Only</option>
+        <option value="Curated">Curated Only</option>
+        <option value="Live: Greenhouse">Greenhouse</option>
+        <option value="Live: Lever">Lever</option>
+        <option value="Live: Ashby">Ashby</option>
+        <option value="Live: Arbeitnow">Arbeitnow</option>
+      </select>
+      <select id="tracker-filter" aria-label="Filter by personal tracker">
+        <option value="all">Tracker: All</option>
+        <option value="saved">Saved Only</option>
+        <option value="applied">Applied Only</option>
+        <option value="todo">Not Applied Yet</option>
+      </select>
       <select id="sort-by" aria-label="Sort opportunities">
         <option value="deadline">Sort: Soonest Deadline</option>
         <option value="posted">Sort: Newest Posted</option>
@@ -302,7 +364,11 @@
 
     <div class="meta-bar">
       <span id="result-count">Loading opportunities...</span>
-      <span id="last-updated"></span>
+      <div class="meta-actions">
+        <span id="last-updated"></span>
+        <button type="button" class="btn btn-sm" id="copy-link-btn">Copy Share Link</button>
+        <button type="button" class="btn btn-sm" id="reset-filters-btn">Reset Filters</button>
+      </div>
     </div>
 
     <div class="table-wrap">
@@ -316,20 +382,59 @@
             <th>Deadline</th>
             <th>Status</th>
             <th>Source</th>
+            <th>Tracker</th>
             <th>Apply</th>
           </tr>
         </thead>
         <tbody id="table-body"></tbody>
       </table>
       <div id="empty-state" class="empty-state" hidden>
-        No internships matched your current filters. Try switching Status to "All Statuses" or clearing the search box.
+        No internships matched your current filters. Try clicking "Reset Filters" or switching Status to "All Statuses".
       </div>
     </div>
   </div>
 
   <script>
     const OPEN_STATUSES = new Set(["Active", "Rolling", "TBD"]);
+    const TRACKER_KEY = "internships_2026_tracker_v1";
+    const NEW_WINDOW_DAYS = 7;
+
     let allRows = [];
+    let asOfDateStr = new Date().toISOString().slice(0, 10);
+    let trackerState = loadTracker();
+
+    function loadTracker() {
+      try {
+        const raw = localStorage.getItem(TRACKER_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch (_) {
+        return {};
+      }
+    }
+
+    function saveTracker() {
+      try {
+        localStorage.setItem(TRACKER_KEY, JSON.stringify(trackerState));
+      } catch (_) {
+        // Ignore storage quota errors cleanly.
+      }
+      updateTrackerKPI();
+    }
+
+    function rowId(r) {
+      return (r.link || `${r.organization}::${r.role}`).toLowerCase();
+    }
+
+    function updateTrackerKPI() {
+      let savedCount = 0;
+      let appliedCount = 0;
+      for (const entry of Object.values(trackerState)) {
+        if (entry && entry.saved) savedCount++;
+        if (entry && entry.applied) appliedCount++;
+      }
+      document.getElementById("kpi-tracker").textContent = `${savedCount} / ${appliedCount}`;
+    }
 
     // RFC-4180 CSV parser so quoted commas like "Washington, DC" never break columns.
     function parseCSV(text) {
@@ -388,6 +493,15 @@
       return d < today ? "Expired" : "Active";
     }
 
+    function isRecentPost(postedStr) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(postedStr || "")) return false;
+      const postedMs = Date.parse(`${postedStr}T00:00:00Z`);
+      const refMs = Date.parse(`${asOfDateStr}T00:00:00Z`);
+      if (Number.isNaN(postedMs) || Number.isNaN(refMs)) return false;
+      const diffDays = (refMs - postedMs) / 86400000;
+      return diffDays >= 0 && diffDays <= NEW_WINDOW_DAYS;
+    }
+
     function normalizeRow(row) {
       const deadline = (row["Deadline"] || "").trim();
       return {
@@ -411,6 +525,7 @@
         if (jsonResp.ok) {
           const payload = await jsonResp.json();
           if (payload.as_of_date) {
+            asOfDateStr = payload.as_of_date;
             document.getElementById("last-updated").textContent = `Last synced: ${payload.as_of_date}`;
           }
           return (payload.opportunities || []).map(normalizeRow);
@@ -440,6 +555,59 @@
       document.getElementById("kpi-open").textContent = String(openCount);
       document.getElementById("kpi-live").textContent = String(liveCount);
       document.getElementById("kpi-countries").textContent = String(countries.length);
+      updateTrackerKPI();
+    }
+
+    function applyQueryParams() {
+      const params = new URLSearchParams(window.location.search);
+      const map = {
+        q: "search",
+        status: "status-filter",
+        country: "country-filter",
+        mode: "mode-filter",
+        source: "source-filter",
+        tracker: "tracker-filter",
+        sort: "sort-by"
+      };
+      for (const [param, elId] of Object.entries(map)) {
+        const val = params.get(param);
+        if (!val) continue;
+        const el = document.getElementById(elId);
+        if (el.tagName === "INPUT" || [...el.options].some(o => o.value === val)) {
+          el.value = val;
+        }
+      }
+    }
+
+    function syncQueryParams() {
+      const defaults = {
+        q: "",
+        status: "open",
+        country: "all",
+        mode: "all",
+        source: "all",
+        tracker: "all",
+        sort: "deadline"
+      };
+      const values = {
+        q: document.getElementById("search").value.trim(),
+        status: document.getElementById("status-filter").value,
+        country: document.getElementById("country-filter").value,
+        mode: document.getElementById("mode-filter").value,
+        source: document.getElementById("source-filter").value,
+        tracker: document.getElementById("tracker-filter").value,
+        sort: document.getElementById("sort-by").value
+      };
+
+      const params = new URLSearchParams();
+      for (const [key, val] of Object.entries(values)) {
+        if (val && val !== defaults[key]) {
+          params.set(key, val);
+        }
+      }
+      const query = params.toString();
+      const nextUrl = query ? `${window.location.pathname}?${query}` : window.location.pathname;
+      history.replaceState(null, "", nextUrl);
     }
 
     function statusBadgeClass(status) {
@@ -451,10 +619,14 @@
     }
 
     function renderTable() {
+      syncQueryParams();
+
       const query = document.getElementById("search").value.trim().toLowerCase();
       const statusVal = document.getElementById("status-filter").value;
       const countryVal = document.getElementById("country-filter").value;
       const modeVal = document.getElementById("mode-filter").value;
+      const sourceVal = document.getElementById("source-filter").value;
+      const trackerVal = document.getElementById("tracker-filter").value;
       const sortVal = document.getElementById("sort-by").value;
 
       let filtered = allRows.filter(r => {
@@ -462,6 +634,14 @@
         if (statusVal !== "open" && statusVal !== "all" && r.status !== statusVal) return false;
         if (countryVal !== "all" && r.country !== countryVal) return false;
         if (modeVal !== "all" && !r.mode.toLowerCase().includes(modeVal.toLowerCase())) return false;
+        if (sourceVal === "live" && !r.source.startsWith("Live:")) return false;
+        if (sourceVal !== "all" && sourceVal !== "live" && r.source !== sourceVal) return false;
+
+        const track = trackerState[rowId(r)] || {};
+        if (trackerVal === "saved" && !track.saved) return false;
+        if (trackerVal === "applied" && !track.applied) return false;
+        if (trackerVal === "todo" && track.applied) return false;
+
         if (query) {
           const hay = `${r.organization} ${r.role} ${r.industry} ${r.location} ${r.country} ${r.source}`.toLowerCase();
           if (!hay.includes(query)) return false;
@@ -474,7 +654,7 @@
         if (sortVal === "posted") return (b.posted || "").localeCompare(a.posted || "");
         const da = /^\d{4}-\d{2}-\d{2}$/.test(a.deadline) ? `0-${a.deadline}` : (a.deadline.toLowerCase() === "rolling" ? "1-rolling" : "2-tbd");
         const db = /^\d{4}-\d{2}-\d{2}$/.test(b.deadline) ? `0-${b.deadline}` : (b.deadline.toLowerCase() === "rolling" ? "1-rolling" : "2-tbd");
-        return da.localeCompare(db) || a.organization.localeCompare(b.organization);
+        return da.localeCompare(db) || (b.posted || "").localeCompare(a.posted || "") || a.organization.localeCompare(b.organization);
       });
 
       const tbody = document.getElementById("table-body");
@@ -484,6 +664,8 @@
 
       for (const r of filtered) {
         const tr = document.createElement("tr");
+        const id = rowId(r);
+        const state = trackerState[id] || { saved: false, applied: false };
 
         const tdOrg = document.createElement("td");
         const orgDiv = document.createElement("div");
@@ -495,7 +677,24 @@
         tdOrg.append(orgDiv, indDiv);
 
         const tdRole = document.createElement("td");
-        tdRole.textContent = r.role;
+        const roleWrap = document.createElement("div");
+        roleWrap.className = "role-wrap";
+        const roleSpan = document.createElement("span");
+        roleSpan.textContent = r.role;
+        roleWrap.appendChild(roleSpan);
+        if (isRecentPost(r.posted)) {
+          const newBadge = document.createElement("span");
+          newBadge.className = "badge badge-new";
+          newBadge.textContent = "NEW";
+          roleWrap.appendChild(newBadge);
+        }
+        tdRole.appendChild(roleWrap);
+        if (r.posted) {
+          const postSub = document.createElement("div");
+          postSub.className = "sub-text";
+          postSub.textContent = `Posted: ${r.posted}`;
+          tdRole.appendChild(postSub);
+        }
 
         const tdLoc = document.createElement("td");
         const locDiv = document.createElement("div");
@@ -523,6 +722,37 @@
         srcSpan.textContent = r.source.replace("Live: ", "");
         tdSource.appendChild(srcSpan);
 
+        const tdTrack = document.createElement("td");
+        const group = document.createElement("div");
+        group.className = "track-group";
+
+        const saveBtn = document.createElement("button");
+        saveBtn.type = "button";
+        saveBtn.className = `track-btn${state.saved ? " saved" : ""}`;
+        saveBtn.textContent = state.saved ? "★ Saved" : "☆ Save";
+        saveBtn.addEventListener("click", () => {
+          const cur = trackerState[id] || { saved: false, applied: false };
+          cur.saved = !cur.saved;
+          trackerState[id] = cur;
+          saveTracker();
+          renderTable();
+        });
+
+        const applyBtn = document.createElement("button");
+        applyBtn.type = "button";
+        applyBtn.className = `track-btn${state.applied ? " applied" : ""}`;
+        applyBtn.textContent = state.applied ? "✓ Applied" : "Applied?";
+        applyBtn.addEventListener("click", () => {
+          const cur = trackerState[id] || { saved: false, applied: false };
+          cur.applied = !cur.applied;
+          trackerState[id] = cur;
+          saveTracker();
+          renderTable();
+        });
+
+        group.append(saveBtn, applyBtn);
+        tdTrack.appendChild(group);
+
         const tdApply = document.createElement("td");
         if (/^https?:\/\//i.test(r.link)) {
           const a = document.createElement("a");
@@ -536,7 +766,7 @@
           tdApply.textContent = "—";
         }
 
-        tr.append(tdOrg, tdRole, tdLoc, tdMode, tdDeadline, tdStatus, tdSource, tdApply);
+        tr.append(tdOrg, tdRole, tdLoc, tdMode, tdDeadline, tdStatus, tdSource, tdTrack, tdApply);
         tbody.appendChild(tr);
       }
     }
@@ -545,15 +775,38 @@
       try {
         allRows = await loadDataset();
         populateFilters(allRows);
+        applyQueryParams();
         renderTable();
       } catch (err) {
         document.getElementById("result-count").textContent = "Failed to load dataset.";
         console.error(err);
       }
 
-      ["search", "status-filter", "country-filter", "mode-filter", "sort-by"].forEach(id => {
+      ["search", "status-filter", "country-filter", "mode-filter", "source-filter", "tracker-filter", "sort-by"].forEach(id => {
         document.getElementById(id).addEventListener("input", renderTable);
         document.getElementById(id).addEventListener("change", renderTable);
+      });
+
+      document.getElementById("copy-link-btn").addEventListener("click", async () => {
+        const btn = document.getElementById("copy-link-btn");
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          btn.textContent = "Copied!";
+          setTimeout(() => { btn.textContent = "Copy Share Link"; }, 1800);
+        } catch (_) {
+          btn.textContent = "Copy failed";
+        }
+      });
+
+      document.getElementById("reset-filters-btn").addEventListener("click", () => {
+        document.getElementById("search").value = "";
+        document.getElementById("status-filter").value = "open";
+        document.getElementById("country-filter").value = "all";
+        document.getElementById("mode-filter").value = "all";
+        document.getElementById("source-filter").value = "all";
+        document.getElementById("tracker-filter").value = "all";
+        document.getElementById("sort-by").value = "deadline";
+        renderTable();
       });
     }
 

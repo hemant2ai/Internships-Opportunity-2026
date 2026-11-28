@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
-- **Total Tracked:** 96 opportunities across **16** regions/countries
-- **Open / Accepting Applications:** 84 (`0` dated active, `77` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 69 (auto-updated via Greenhouse & Arbeitnow public APIs)
+- **Total Tracked:** 203 opportunities across **21** regions/countries
+- **Open / Accepting Applications:** 191 (`0` dated active, `184` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 176 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -44,6 +44,8 @@ flowchart LR
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amazon | Operations Manager Intern | USA | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
+| Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
+| Brex | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
 | Cloudflare | Product Manager Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) |
 | Cloudflare | Product Manager Intern (2027) - Lisbon, PT | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
@@ -51,24 +53,22 @@ flowchart LR
 | Cloudflare | Software Engineer Intern (2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
 | Cloudflare | Software Engineer Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
 | Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
-| Creative Clicks B.V. | Data & BI Intern | Amsterdam, Noord-Holland, Netherlands | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/data-bi-intern-amsterdam-269559) |
-| Databricks | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
-| Databricks | PhD GenAI Research Scientist Intern | San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002) |
-| Databricks | Product Design Intern (2027 Start) | San Francisco, California; Seattle, Washington | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002) |
-| Databricks | Product Management Intern (2027) - Amsterdam | Amsterdam, Netherlands | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) |
-| Databricks | Product Management Intern (2027) - Belgrade | Belgrade, Serbia | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) |
-| Databricks | Product Management Intern (2027) - Berlin | Berlin, Germany | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002) |
-| Databricks | Product Management Intern (Summer 2027) | Bellevue, Washington; Mountain View, California; San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002) |
-| Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
-| Databricks | Software Engineering Intern (2027 Start) - Aarhus | Aarhus, Denmark | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) |
-| Databricks | Software Engineering Intern (2027 Start) - Amsterdam | Amsterdam, Netherlands | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002) |
-| Databricks | Software Engineering Intern (2027 Start) - Belgrade | Belgrade, Serbia | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) |
-| Databricks | Software Engineering Intern (2027 Start) - Berlin | Berlin, Germany | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) |
-| Databricks | Software Engineering Intern (2027 Start) - London | London, United Kingdom | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) |
-| Doctolib | AI Engineer Intern (x/f/m) - Paris | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709) |
-| Duolingo | AI Research Intern (PhD) | New York, NY; Pittsburgh, PA | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) |
+| Cohere | Research Internship (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
+| Cohere | Machine Learning Intern/Co-op  (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
+| Coinbase | Acceleration Programs Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363) |
+| Coinbase | Accounting Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
+| Coinbase | Analytics Engineer Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) |
+| Coinbase | Associate Product Manager Intern | Hybrid - San Francisco, CA | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
+| Coinbase | Business Controller Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366) |
+| Coinbase | Credit Risk Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175369?gh_jid=8175369) |
+| Coinbase | Employee and Workplace Experience Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429) |
+| Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
+| Coinbase | Institutional Operations Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
+| Coinbase | Internal Audit Analytics Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238) |
+| Coinbase | Internal Audit Intern | Hybrid - New York, NY | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
+| Coinbase | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | Hybrid | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
 
-*Showing 25 of 84 open listings. Browse & filter all 96 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 191 open listings. Browse & filter all 203 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

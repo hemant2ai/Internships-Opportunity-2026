@@ -131,7 +131,7 @@ def update_readme(rows: list[dict[str, str]], readme_path: Path = README_PATH, t
         f"- **Total Tracked:** {len(rows)} opportunities across **{countries_count}** regions/countries\n"
         f"- **Open / Accepting Applications:** {open_count} "
         f"(`{status_counts['Active']}` dated active, `{status_counts['Rolling']}` rolling, `{status_counts['TBD']}` TBD)\n"
-        f"- **Live-Synced Feed Entries:** {live_count} (auto-updated via Greenhouse & Arbeitnow public APIs)"
+        f"- **Live-Synced Feed Entries:** {live_count} (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)"
     )
 
     open_rows = [r for r in rows if r["Status"] in {"Active", "Rolling", "TBD"}]
