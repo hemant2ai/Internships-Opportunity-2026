@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T19:24:03.894397+00:00",
-  "as_of_date": "2026-11-28",
-  "total": 369,
-  "open_count": 357,
+  "generated_at": "2026-11-29T04:48:21.039769+00:00",
+  "as_of_date": "2026-11-29",
+  "total": 373,
+  "open_count": 361,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 350,
+    "Rolling": 354,
     "TBD": 7
   },
   "opportunities": [
@@ -4803,6 +4803,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-11-28",
       "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/wehrtyou/data-scientist-intern-2027-london-61925",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Enpal",
+      "Role/Title": "Intern Credit Operations & Automation (f/m/x)",
+      "Industry": "Headquarter Growth",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "bunch",
+      "Role/Title": "Customer Success Internship (f/m/d)",
+      "Industry": "Delivery",
+      "Location": "Hamburg",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-28",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Bitstack",
+      "Role/Title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+      "Industry": "Engineering",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-28",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Voodoo",
+      "Role/Title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
+      "Industry": "Gaming",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-28",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
