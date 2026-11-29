@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T14:48:49.245812+00:00",
+  "generated_at": "2026-11-29T23:34:03.005023+00:00",
   "as_of_date": "2026-11-29",
-  "total": 374,
-  "open_count": 362,
+  "total": 378,
+  "open_count": 366,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 355,
+    "Rolling": 359,
     "TBD": 7
   },
   "opportunities": [
@@ -4868,6 +4868,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-11-29",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/nabla/marketing-france-internship-paris-15087",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "GeneralMind",
+      "Role/Title": "Value Delivery Intern - Automations",
+      "Industry": "SAP/ERP Consulting",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/generalmind/value-delivery-intern-automations-berlin-452945",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Transreport Limited",
+      "Role/Title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
+      "Industry": "Remote",
+      "Location": "London",
+      "Country": "UK",
+      "Mode": "Remote",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+      "Role/Title": "Talent & Recruitment Internship",
+      "Industry": "Remote",
+      "Location": "Utrecht",
+      "Country": "Netherlands",
+      "Mode": "Remote",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "BOAS",
+      "Role/Title": "Vintage Fashion Operations and Costumer Service Internship - BOAS",
+      "Industry": "Customer Service",
+      "Location": "Amsterdam",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/boas/vintage-fashion-operations-and-costumer-service-internship-boas-amsterdam-304900",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
