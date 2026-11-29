@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-11-29 (UTC)
-- **Total Tracked:** 373 opportunities across **30** regions/countries
-- **Open / Accepting Applications:** 361 (`0` dated active, `354` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 346 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 374 opportunities across **30** regions/countries
+- **Open / Accepting Applications:** 362 (`0` dated active, `355` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 347 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
 | Cohere | Research Internship (Winter 2027) | Canada | Remote | Rolling | `Rolling` | Live: Ashby | [Apply](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) |
 
-*Showing 25 of 361 open listings. Browse & filter all 373 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 362 open listings. Browse & filter all 374 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

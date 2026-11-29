@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T04:48:21.039769+00:00",
+  "generated_at": "2026-11-29T14:48:49.245812+00:00",
   "as_of_date": "2026-11-29",
-  "total": 373,
-  "open_count": 361,
+  "total": 374,
+  "open_count": 362,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 354,
+    "Rolling": 355,
     "TBD": 7
   },
   "opportunities": [
@@ -4855,6 +4855,19 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-11-28",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Nabla",
+      "Role/Title": "Marketing France - Internship",
+      "Industry": "GTM - France",
+      "Location": "Paris office",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-11-29",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/nabla/marketing-france-internship-paris-15087",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
