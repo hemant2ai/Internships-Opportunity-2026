@@ -14,7 +14,7 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-11-29 (UTC)
+- **Last Synced:** 2026-11-30 (UTC)
 - **Total Tracked:** 378 opportunities across **30** regions/countries
 - **Open / Accepting Applications:** 366 (`0` dated active, `359` rolling, `7` TBD)
 - **Live-Synced Feed Entries:** 351 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
