@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-11-30 (UTC)
-- **Total Tracked:** 378 opportunities across **30** regions/countries
-- **Open / Accepting Applications:** 366 (`0` dated active, `359` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 351 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 388 opportunities across **32** regions/countries
+- **Open / Accepting Applications:** 376 (`0` dated active, `369` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 361 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Cloudflare | Software Engineer Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
 | Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
 
-*Showing 25 of 366 open listings. Browse & filter all 378 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 376 open listings. Browse & filter all 388 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
