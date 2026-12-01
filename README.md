@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-11-30 (UTC)
-- **Total Tracked:** 388 opportunities across **32** regions/countries
-- **Open / Accepting Applications:** 376 (`0` dated active, `369` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 361 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-01 (UTC)
+- **Total Tracked:** 412 opportunities across **34** regions/countries
+- **Open / Accepting Applications:** 400 (`0` dated active, `393` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 385 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -50,6 +50,7 @@ flowchart LR
 | Airbnb | Sales Development Intern, Services, Italy | Milan, Italy | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8372095?gh_jid=8372095) |
 | Airbnb | Sales Development Intern, Services, Spain | Barcelona, Spain | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8372424?gh_jid=8372424) |
 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
+| Airbnb | Legal Intern, Tax | United States | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | Amazon | Operations Manager Intern | USA | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
@@ -66,9 +67,8 @@ flowchart LR
 | Cloudflare | Product Manager Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
 | Cloudflare | Software Engineer Intern (2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) |
 | Cloudflare | Software Engineer Intern (2027) - Austin, TX | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) |
-| Cloudflare | Software Engineer Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) |
 
-*Showing 25 of 376 open listings. Browse & filter all 388 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 400 open listings. Browse & filter all 412 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
