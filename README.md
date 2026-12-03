@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-02 (UTC)
-- **Total Tracked:** 420 opportunities across **35** regions/countries
-- **Open / Accepting Applications:** 408 (`0` dated active, `401` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 393 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-03 (UTC)
+- **Total Tracked:** 422 opportunities across **36** regions/countries
+- **Open / Accepting Applications:** 410 (`0` dated active, `403` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 395 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Cloudflare | Product Manager Intern (2027) - Lisbon, PT | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008) |
 | Cloudflare | Product Manager Intern (2027) - London, UK | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) |
 
-*Showing 25 of 408 open listings. Browse & filter all 420 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 410 open listings. Browse & filter all 422 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

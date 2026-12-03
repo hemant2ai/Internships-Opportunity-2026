@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T09:52:06.724320+00:00",
-  "as_of_date": "2026-12-02",
-  "total": 420,
-  "open_count": 408,
+  "generated_at": "2026-12-03T14:14:15.096715+00:00",
+  "as_of_date": "2026-12-03",
+  "total": 422,
+  "open_count": 410,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 401,
+    "Rolling": 403,
     "TBD": 7
   },
   "opportunities": [
@@ -5466,6 +5466,32 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-01",
       "Application Link": "https://www.arbeitnow.ch/jobs/companies/dufour-aerospace/ai-enablement-intern-dubendorf-70409",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Vesoma",
+      "Role/Title": "Design Studio Intern",
+      "Industry": "Design",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-03",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/vesoma/design-studio-intern-garching-bei-munchen-167828",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Institut Mines-Télécom",
+      "Role/Title": "Master's Thesis Internship (5 months) Does AI-generated music  make us move as much?",
+      "Industry": "Data analytics et Intelligence artificielle",
+      "Location": "Alès, Occitanie, France",
+      "Country": "France",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-03",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/masters-thesis-internship-5-months-does-ai-generated-music-make-us-move-as-much-ales-184488",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
