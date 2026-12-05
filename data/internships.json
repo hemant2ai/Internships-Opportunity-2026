@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T20:08:47.570004+00:00",
-  "as_of_date": "2026-12-04",
-  "total": 434,
-  "open_count": 422,
+  "generated_at": "2026-12-05T05:26:04.486422+00:00",
+  "as_of_date": "2026-12-05",
+  "total": 440,
+  "open_count": 428,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 415,
+    "Rolling": 421,
     "TBD": 7
   },
   "opportunities": [
@@ -5648,6 +5648,84 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-04",
       "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/waymo/2027-summer-intern-phd-machine-learning-simulation-realism-london-178841",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "plancraft",
+      "Role/Title": "Working Student / Intern GTM AI Growth Development (f/m/d)",
+      "Industry": "Revenue Operations",
+      "Location": "Hamburg (hybrid)",
+      "Country": "Germany",
+      "Mode": "Hybrid",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "Machine Learning Engineer Intern - Radar Processing",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/machine-learning-engineer-intern-radar-processing-paris-126975",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "Computer Vision Intern - Obstacle Avoidance",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-obstacle-avoidance-paris-344345",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "C2 Optronic System Intern",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/c2-optronic-system-intern-paris-135822",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "Machine Learning Engineer Intern - Agentic Drones",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/machine-learning-engineer-intern-agentic-drones-paris-191335",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Swisscom",
+      "Role/Title": "IT Internship: Backend Engineer",
+      "Industry": "IT & DevOps",
+      "Location": "Rotterdam, Zuid-Holland, Netherlands",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-04",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-backend-engineer-rotterdam-367215",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
