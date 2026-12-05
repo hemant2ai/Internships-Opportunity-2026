@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T14:57:20.133275+00:00",
+  "generated_at": "2026-12-05T23:38:59.371126+00:00",
   "as_of_date": "2026-12-05",
-  "total": 445,
-  "open_count": 433,
+  "total": 450,
+  "open_count": 438,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 426,
+    "Rolling": 431,
     "TBD": 7
   },
   "opportunities": [
@@ -5791,6 +5791,71 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-05",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/ogilvy/indomo-ai-marketing-transformation-internship-amsterdam-372518",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Melotech",
+      "Role/Title": "Entrepreneur in Residence (Intern)",
+      "Industry": "Management",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/melotech/entrepreneur-in-residence-intern-berlin-396304",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Melotech",
+      "Role/Title": "Founders Associate Intern | Summer 2027",
+      "Industry": "Management",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/melotech/founders-associate-intern-summer-2027-berlin-365898",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Taktile",
+      "Role/Title": "Software Engineer Internship for HPI Students",
+      "Industry": "Engineering",
+      "Location": "Berlin Office",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/taktile/software-engineer-internship-for-hpi-students-berlin-209918",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Wemolo",
+      "Role/Title": "Intern Marketing (all genders)",
+      "Industry": "Early Careers",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/wemolo/intern-marketing-all-genders-munchen-426777",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Voodoo",
+      "Role/Title": "Business Development & Strategic Partnerships Intern",
+      "Industry": "Gaming",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-05",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/voodoo/business-development-strategic-partnerships-intern-paris-146421",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }

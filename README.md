@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-12-05 (UTC)
-- **Total Tracked:** 445 opportunities across **36** regions/countries
-- **Open / Accepting Applications:** 433 (`0` dated active, `426` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 418 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 450 opportunities across **36** regions/countries
+- **Open / Accepting Applications:** 438 (`0` dated active, `431` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 423 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | bunch | Customer Success Internship (f/m/d) | Hamburg | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409) |
 | Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
 
-*Showing 25 of 433 open listings. Browse & filter all 445 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 438 open listings. Browse & filter all 450 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
