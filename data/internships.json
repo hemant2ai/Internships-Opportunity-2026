@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T23:38:59.371126+00:00",
-  "as_of_date": "2026-12-05",
-  "total": 450,
-  "open_count": 438,
+  "generated_at": "2026-12-06T05:00:38.934727+00:00",
+  "as_of_date": "2026-12-06",
+  "total": 452,
+  "open_count": 440,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 431,
+    "Rolling": 433,
     "TBD": 7
   },
   "opportunities": [
@@ -5856,6 +5856,32 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-05",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/voodoo/business-development-strategic-partnerships-intern-paris-146421",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Hipeople Official",
+      "Role/Title": "GTM/ sales intern",
+      "Industry": "GTM",
+      "Location": "Berlin Office (HQ)",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-06",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/hipeople-official/gtm-sales-intern-berlin-131156",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Artefactjobs",
+      "Role/Title": "Accounting intern - Paris",
+      "Industry": "Corporate Functions",
+      "Location": "9th arrondissement of Paris, 75009, Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-06",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }

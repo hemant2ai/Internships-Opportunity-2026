@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-05 (UTC)
-- **Total Tracked:** 450 opportunities across **36** regions/countries
-- **Open / Accepting Applications:** 438 (`0` dated active, `431` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 423 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-06 (UTC)
+- **Total Tracked:** 452 opportunities across **36** regions/countries
+- **Open / Accepting Applications:** 440 (`0` dated active, `433` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 425 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -57,6 +57,7 @@ flowchart LR
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
 | Artefact | Accounting Intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefact/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-490611) |
+| Artefactjobs | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137) |
 | Artefactlinkedin | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-276398) |
 | Bitstack | Founder's Associate (Engineering, Product & Operations) - Internship | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525) |
 | Bliro | Internship - AI Operations & Automation (m/f/d) | Munich Office | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827) |
@@ -66,9 +67,8 @@ flowchart LR
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
 | Brex | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | bunch | Customer Success Internship (f/m/d) | Hamburg | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409) |
-| Cloudflare | People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027) | In-Office | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449) |
 
-*Showing 25 of 438 open listings. Browse & filter all 450 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 440 open listings. Browse & filter all 452 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
