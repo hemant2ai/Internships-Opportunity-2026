@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T14:56:14.053054+00:00",
+  "generated_at": "2026-12-06T23:46:56.971290+00:00",
   "as_of_date": "2026-12-06",
-  "total": 454,
-  "open_count": 442,
+  "total": 455,
+  "open_count": 443,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 435,
+    "Rolling": 436,
     "TBD": 7
   },
   "opportunities": [
@@ -5908,6 +5908,19 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-06",
       "Application Link": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Mistral.ai",
+      "Role/Title": "IP & Licensing - Intern",
+      "Industry": "Legal",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-06",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/mistralai/ip-licensing-intern-paris-343070",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
