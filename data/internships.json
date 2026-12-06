@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T05:00:38.934727+00:00",
+  "generated_at": "2026-12-06T14:56:14.053054+00:00",
   "as_of_date": "2026-12-06",
-  "total": 452,
-  "open_count": 440,
+  "total": 454,
+  "open_count": 442,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 433,
+    "Rolling": 435,
     "TBD": 7
   },
   "opportunities": [
@@ -5882,6 +5882,32 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-06",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Finmid.com",
+      "Role/Title": "Strategy & Operations Intern - Ops Focus",
+      "Industry": "Internship Opportunities",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-06",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/finmidcom/strategy-operations-intern-ops-focus-stresemannstrasse-123-23639",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Amperecloud GmbH",
+      "Role/Title": "Founder’s Associate Intern (m/w/d)",
+      "Industry": "Business Operations",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-06",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
