@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-06 (UTC)
-- **Total Tracked:** 455 opportunities across **36** regions/countries
-- **Open / Accepting Applications:** 443 (`0` dated active, `436` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 428 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-07 (UTC)
+- **Total Tracked:** 458 opportunities across **36** regions/countries
+- **Open / Accepting Applications:** 446 (`0` dated active, `439` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 431 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
 | Brex | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 
-*Showing 25 of 443 open listings. Browse & filter all 455 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 446 open listings. Browse & filter all 458 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

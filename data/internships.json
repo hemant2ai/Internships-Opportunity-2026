@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T23:46:56.971290+00:00",
-  "as_of_date": "2026-12-06",
-  "total": 455,
-  "open_count": 443,
+  "generated_at": "2026-12-07T05:27:13.455109+00:00",
+  "as_of_date": "2026-12-07",
+  "total": 458,
+  "open_count": 446,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 436,
+    "Rolling": 439,
     "TBD": 7
   },
   "opportunities": [
@@ -5921,6 +5921,45 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-06",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/mistralai/ip-licensing-intern-paris-343070",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Revel8",
+      "Role/Title": "Applied AI Intern – Go-to-Market (all genders)",
+      "Industry": "Applied AI",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Tomtom",
+      "Role/Title": "Talent Acquisition Internship",
+      "Industry": "HR",
+      "Location": "Amsterdam, The Netherlands",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/tomtom/talent-acquisition-internship-amsterdam-the-netherlands-366671",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Tomtom",
+      "Role/Title": "Data Sourcing Intern",
+      "Industry": "C&P Strategic Partnerships",
+      "Location": "Amsterdam, The Netherlands",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/tomtom/data-sourcing-intern-amsterdam-the-netherlands-392404",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
