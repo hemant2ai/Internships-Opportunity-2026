@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T05:27:13.455109+00:00",
+  "generated_at": "2026-12-07T17:58:44.298756+00:00",
   "as_of_date": "2026-12-07",
-  "total": 458,
-  "open_count": 446,
+  "total": 461,
+  "open_count": 449,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 439,
+    "Rolling": 442,
     "TBD": 7
   },
   "opportunities": [
@@ -5960,6 +5960,45 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-07",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/tomtom/data-sourcing-intern-amsterdam-the-netherlands-392404",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Pinterest",
+      "Role/Title": "Software Engineer Intern, AI Enablement (USA)",
+      "Industry": "Consumer Tech / AI",
+      "Location": "San Francisco, CA, US; Seattle, WA, US",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Millibar Technologies",
+      "Role/Title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+      "Industry": "Remote",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Remote",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Millibar Technologies",
+      "Role/Title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
+      "Industry": "Remote",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Remote",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-07",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
