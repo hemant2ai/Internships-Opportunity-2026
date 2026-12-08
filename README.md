@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-12-08 (UTC)
-- **Total Tracked:** 469 opportunities across **37** regions/countries
-- **Open / Accepting Applications:** 457 (`0` dated active, `450` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 442 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 476 opportunities across **37** regions/countries
+- **Open / Accepting Applications:** 464 (`0` dated active, `457` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 449 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -60,15 +60,15 @@ flowchart LR
 | Artefact | Accounting Intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefact/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-490611) |
 | Artefactjobs | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137) |
 | Artefactlinkedin | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-276398) |
+| Backmarket | AI Quality & Evaluation Intern | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829) |
 | Bitstack | Founder's Associate (Engineering, Product & Operations) - Internship | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525) |
 | Bliro | Internship - AI Operations & Automation (m/f/d) | Munich Office | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827) |
 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Toronto, Ontario , Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) |
 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | BOAS | Vintage Fashion Operations and Costumer Service Internship - BOAS | Amsterdam | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.nl/jobs/companies/boas/vintage-fashion-operations-and-costumer-service-internship-boas-amsterdam-304900) |
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
-| Brex | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 
-*Showing 25 of 457 open listings. Browse & filter all 469 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 464 open listings. Browse & filter all 476 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

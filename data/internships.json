@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T05:59:33.041325+00:00",
+  "generated_at": "2026-12-08T17:53:44.263860+00:00",
   "as_of_date": "2026-12-08",
-  "total": 469,
-  "open_count": 457,
+  "total": 476,
+  "open_count": 464,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 450,
+    "Rolling": 457,
     "TBD": 7
   },
   "opportunities": [
@@ -6103,6 +6103,97 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-08",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/cxg/customer-success-performance-intern-paris-142816",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "MongoDB",
+      "Role/Title": "2027 - AI and People Transformation Intern, NYC",
+      "Industry": "Databases / Cloud",
+      "Location": "New York City",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "MongoDB",
+      "Role/Title": "2027 - Finance Intern, San Francisco",
+      "Industry": "Databases / Cloud",
+      "Location": "San Francisco",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "MongoDB",
+      "Role/Title": "2027 - Tax Intern, New York City",
+      "Industry": "Databases / Cloud",
+      "Location": "New York City",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Comitis Capital",
+      "Role/Title": "Private Equity Intern (m/f/d) from April 2027",
+      "Industry": "Asset",
+      "Location": "Frankfurt am Main",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/comitis-capital/private-equity-intern-from-april-2027-frankfurt-am-main-190549",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "The Exploration Company",
+      "Role/Title": "TPS Intern",
+      "Industry": "Engineering",
+      "Location": "Bordeaux, France",
+      "Country": "France",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tps-intern-bordeaux-45542",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Inbolt.com",
+      "Role/Title": "R&D Computer Vision Intern",
+      "Industry": "Engineering",
+      "Location": "Paris, FR",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/inboltcom/rd-computer-vision-intern-paris-405967",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Backmarket",
+      "Role/Title": "AI Quality & Evaluation Intern",
+      "Industry": "INTERNSHIPS",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-08",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
