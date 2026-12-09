@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-08 (UTC)
-- **Total Tracked:** 476 opportunities across **37** regions/countries
-- **Open / Accepting Applications:** 464 (`0` dated active, `457` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 449 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-09 (UTC)
+- **Total Tracked:** 497 opportunities across **39** regions/countries
+- **Open / Accepting Applications:** 485 (`0` dated active, `478` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 470 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | BOAS | Vintage Fashion Operations and Costumer Service Internship - BOAS | Amsterdam | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.nl/jobs/companies/boas/vintage-fashion-operations-and-costumer-service-internship-boas-amsterdam-304900) |
 | Brex | Operations Intern | São Paulo, São Paulo, Brazil | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://www.brex.com/careers/8936631002?gh_jid=8936631002) |
 
-*Showing 25 of 464 open listings. Browse & filter all 476 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 485 open listings. Browse & filter all 497 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
