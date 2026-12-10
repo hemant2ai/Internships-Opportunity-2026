@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:45:51.633773+00:00",
-  "as_of_date": "2026-12-09",
-  "total": 505,
-  "open_count": 493,
+  "generated_at": "2026-12-10T12:17:09.495821+00:00",
+  "as_of_date": "2026-12-10",
+  "total": 509,
+  "open_count": 497,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 486,
+    "Rolling": 490,
     "TBD": 7
   },
   "opportunities": [
@@ -6571,6 +6571,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-09",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/karl-lagerfeld/digital-master-data-intern-amsterdam-hq-north-holland-246497",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "Intern, IT Salesforce Engineering, Summer 2027",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Newark, CA",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-09",
+      "Application Link": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "Intern, Supply Chain - Summer 2027",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Phoenix, AZ",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-09",
+      "Application Link": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "charlesriverassociates",
+      "Role/Title": "Praktikant/in, Life Sciences Strategieberatung/Life Sciences Intern (2027 Start) - m/w/d",
+      "Industry": "Life Sciences",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-10",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/praktikant-in-life-sciences-strategieberatung-life-sciences-intern-2027-start-munich-20785",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Sunrock Investments B.V.",
+      "Role/Title": "Software Engineering Intern (AI-assisted development)",
+      "Industry": "Amsterdam",
+      "Location": "Amsterdam, Noord-Holland, Netherlands",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-09",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/software-engineering-intern-ai-assisted-development-amsterdam-285584",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }

@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-09 (UTC)
-- **Total Tracked:** 505 opportunities across **40** regions/countries
-- **Open / Accepting Applications:** 493 (`0` dated active, `486` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 478 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-10 (UTC)
+- **Total Tracked:** 509 opportunities across **40** regions/countries
+- **Open / Accepting Applications:** 497 (`0` dated active, `490` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 482 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Bliro | Founder's Associate Intern - Product (f/m/d) | Munich Office | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bliro/founders-associate-intern-product-munich-108689) |
 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Toronto, Ontario , Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) |
 
-*Showing 25 of 493 open listings. Browse & filter all 505 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 497 open listings. Browse & filter all 509 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
