@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-10 (UTC)
-- **Total Tracked:** 509 opportunities across **40** regions/countries
-- **Open / Accepting Applications:** 497 (`0` dated active, `490` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 482 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-11 (UTC)
+- **Total Tracked:** 522 opportunities across **40** regions/countries
+- **Open / Accepting Applications:** 510 (`0` dated active, `503` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 495 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -42,6 +42,9 @@ flowchart LR
 <!-- LIVE_TABLE:START -->
 | Organization | Role | Location | Mode | Deadline | Status | Source | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Adaptyv | Lab Automation Internship | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-internship-lausanne-228009) |
+| Adaptyv | Intern, Molecular Biology | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-54439) |
+| Adaptyv | Business Operations (Intern / Working Student) | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-347454) |
 | Airbnb | Brand Marketing Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
 | Airbnb | Communications Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
 | Airbnb | Marketing & CRM Intern, Experiences | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
@@ -64,11 +67,8 @@ flowchart LR
 | Artefactlinkedin | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-276398) |
 | Backmarket | AI Quality & Evaluation Intern | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829) |
 | Bitstack | Founder's Associate (Engineering, Product & Operations) - Internship | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525) |
-| Bliro | Internship - AI Operations & Automation (m/f/d) | Munich Office | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827) |
-| Bliro | Founder's Associate Intern - Product (f/m/d) | Munich Office | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/bliro/founders-associate-intern-product-munich-108689) |
-| Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Toronto, Ontario , Canada | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) |
 
-*Showing 25 of 497 open listings. Browse & filter all 509 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 510 open listings. Browse & filter all 522 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
