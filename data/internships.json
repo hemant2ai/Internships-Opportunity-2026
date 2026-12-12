@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T04:53:28.595430+00:00",
+  "generated_at": "2026-12-12T21:22:12.361468+00:00",
   "as_of_date": "2026-12-12",
-  "total": 527,
-  "open_count": 515,
+  "total": 533,
+  "open_count": 521,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 508,
+    "Rolling": 514,
     "TBD": 7
   },
   "opportunities": [
@@ -6857,6 +6857,84 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-12",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/mollie/regional-marketing-intern-benelux-amsterdam-205333",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Lio",
+      "Role/Title": "User Adoption & Product Communication Intern (all genders)",
+      "Industry": "Implementation",
+      "Location": "Munich Office",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/lio/user-adoption-product-communication-intern-all-genders-munich-31442",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "CAPCELLENCE Management GmbH",
+      "Role/Title": "Private Equity Intern Q1 2027",
+      "Industry": "Asset",
+      "Location": "Hamburg",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-q1-2027-hamburg-21014",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "CAPCELLENCE Management GmbH",
+      "Role/Title": "Private Equity „Intern to Analyst“-Programm (m/w/d) - Einstiegsperspektive im PE",
+      "Industry": "Asset",
+      "Location": "Hamburg",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/capcellence-management-gmbh/private-equity-intern-to-analyst-programm-einstiegsperspektive-im-pe-hamburg-49818",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "RF Test & Validation Intern",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/rf-test-validation-intern-paris-291384",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Signal Processing Engineer (RF Processing & Analytics)",
+      "Role/Title": "Computer Vision Intern - Monocular Depth Estimation",
+      "Industry": "R&D",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Qonto",
+      "Role/Title": "Partner Success Intern",
+      "Industry": "Acasi",
+      "Location": "Paris, France",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
