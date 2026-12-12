@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-11 (UTC)
-- **Total Tracked:** 522 opportunities across **40** regions/countries
-- **Open / Accepting Applications:** 510 (`0` dated active, `503` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 495 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-12 (UTC)
+- **Total Tracked:** 527 opportunities across **40** regions/countries
+- **Open / Accepting Applications:** 515 (`0` dated active, `508` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 500 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -66,9 +66,9 @@ flowchart LR
 | Artefactjobs | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137) |
 | Artefactlinkedin | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-276398) |
 | Backmarket | AI Quality & Evaluation Intern | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829) |
-| Bitstack | Founder's Associate (Engineering, Product & Operations) - Internship | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525) |
+| Beo Energy | Entrepreneur in Residence (Intern) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/beo-energy/entrepreneur-in-residence-intern-munich-44271) |
 
-*Showing 25 of 510 open listings. Browse & filter all 522 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 515 open listings. Browse & filter all 527 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

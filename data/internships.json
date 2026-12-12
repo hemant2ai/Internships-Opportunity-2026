@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T08:47:29.766432+00:00",
-  "as_of_date": "2026-12-11",
-  "total": 522,
-  "open_count": 510,
+  "generated_at": "2026-12-12T04:53:28.595430+00:00",
+  "as_of_date": "2026-12-12",
+  "total": 527,
+  "open_count": 515,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 503,
+    "Rolling": 508,
     "TBD": 7
   },
   "opportunities": [
@@ -6792,6 +6792,71 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-10",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/skynrg/strategy-internship-amsterdam-162465",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Robinhood",
+      "Role/Title": "Financial Reporting Intern (Summer 2027)",
+      "Industry": "Fintech",
+      "Location": "Menlo Park, CA",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-11",
+      "Application Link": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Pinterest",
+      "Role/Title": "Product Manager Intern 2027 (USA)",
+      "Industry": "Consumer Tech / AI",
+      "Location": "San Francisco, CA, US",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-11",
+      "Application Link": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Beo Energy",
+      "Role/Title": "Entrepreneur in Residence (Intern)",
+      "Industry": "General",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/beo-energy/entrepreneur-in-residence-intern-munich-44271",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Pelico",
+      "Role/Title": "Spontaneous Application – Internships & Apprenticeships",
+      "Industry": "Spontaneous Application - Interns",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/pelico/spontaneous-application-internships-apprenticeships-paris-161563",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Mollie",
+      "Role/Title": "Regional Marketing Intern - Benelux",
+      "Industry": "Marketing",
+      "Location": "Amsterdam",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-12",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/mollie/regional-marketing-intern-benelux-amsterdam-205333",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
