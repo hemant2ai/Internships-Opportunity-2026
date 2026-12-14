@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T10:58:19.127633+00:00",
-  "as_of_date": "2026-12-13",
-  "total": 533,
-  "open_count": 521,
+  "generated_at": "2026-12-14T02:59:28.167580+00:00",
+  "as_of_date": "2026-12-14",
+  "total": 535,
+  "open_count": 523,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 514,
+    "Rolling": 516,
     "TBD": 7
   },
   "opportunities": [
@@ -6935,6 +6935,32 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-12",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Comena",
+      "Role/Title": "Founder's Associate Intern",
+      "Industry": "GTM",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-13",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/comena/founders-associate-intern-munich-352237",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "ParetoLabs",
+      "Role/Title": "AI Strategy Internship",
+      "Industry": "Project Management",
+      "Location": "Zürich",
+      "Country": "Zürich",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-13",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-strategy-internship-zurich-54895",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }

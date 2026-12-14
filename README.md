@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-13 (UTC)
-- **Total Tracked:** 533 opportunities across **40** regions/countries
-- **Open / Accepting Applications:** 521 (`0` dated active, `514` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 506 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-14 (UTC)
+- **Total Tracked:** 535 opportunities across **40** regions/countries
+- **Open / Accepting Applications:** 523 (`0` dated active, `516` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 508 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Backmarket | AI Quality & Evaluation Intern | Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829) |
 | Beo Energy | Entrepreneur in Residence (Intern) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/beo-energy/entrepreneur-in-residence-intern-munich-44271) |
 
-*Showing 25 of 521 open listings. Browse & filter all 533 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 523 open listings. Browse & filter all 535 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
