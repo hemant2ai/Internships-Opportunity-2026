@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T00:00:06.265944+00:00",
+  "generated_at": "2026-12-15T19:06:56.099868+00:00",
   "as_of_date": "2026-12-15",
-  "total": 539,
-  "open_count": 527,
+  "total": 543,
+  "open_count": 531,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 520,
+    "Rolling": 524,
     "TBD": 7
   },
   "opportunities": [
@@ -7013,6 +7013,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-14",
       "Application Link": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Doctario GmbH",
+      "Role/Title": "Founder's Associate Intern: Growth & Sales (m/w/d)",
+      "Industry": "Business Development",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-15",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Doctario GmbH",
+      "Role/Title": "Software Engineering Intern: AI & Fullstack (m/w/d)",
+      "Industry": "Software Development",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-15",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Alma",
+      "Role/Title": "Product & AI Operations Intern",
+      "Industry": "Product",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-15",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/alma/product-ai-operations-intern-paris-155109",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "ParetoLabs",
+      "Role/Title": "AI Engineering Internship",
+      "Industry": "Data Scientist",
+      "Location": "Zürich",
+      "Country": "Zürich",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-15",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-engineering-internship-zurich-112395",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
