@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T02:59:28.167580+00:00",
-  "as_of_date": "2026-12-14",
-  "total": 535,
-  "open_count": 523,
+  "generated_at": "2026-12-15T00:00:06.265944+00:00",
+  "as_of_date": "2026-12-15",
+  "total": 539,
+  "open_count": 527,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 516,
+    "Rolling": 520,
     "TBD": 7
   },
   "opportunities": [
@@ -6961,6 +6961,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-13",
       "Application Link": "https://www.arbeitnow.ch/jobs/companies/paretolabs/ai-strategy-internship-zurich-54895",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Robinhood",
+      "Role/Title": "Software Engineering Intern, Android (Summer 2027)",
+      "Industry": "Fintech",
+      "Location": "Menlo Park, CA; New York, NY",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-14",
+      "Application Link": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "DeepHealth",
+      "Role/Title": "Product Manager Intern X-Ray",
+      "Industry": "Business and Product",
+      "Location": "Paris, Île-de-France, France",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-14",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/deephealth/product-manager-intern-x-ray-paris-319226",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Voodoo",
+      "Role/Title": "Growth Associate - Performance Marketing (End-of-study internship)",
+      "Industry": "Growth",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-14",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-associate-performance-marketing-end-of-study-internship-paris-420859",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Artefact",
+      "Role/Title": "AI Applied Engineer Intern",
+      "Industry": "AI Engineering",
+      "Location": "Lausanne, Vaud; Zürich",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-14",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
