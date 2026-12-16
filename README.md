@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-15 (UTC)
-- **Total Tracked:** 543 opportunities across **40** regions/countries
-- **Open / Accepting Applications:** 531 (`0` dated active, `524` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 516 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-16 (UTC)
+- **Total Tracked:** 554 opportunities across **41** regions/countries
+- **Open / Accepting Applications:** 542 (`0` dated active, `535` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 527 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -45,6 +45,7 @@ flowchart LR
 | Adaptyv | Lab Automation Internship | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-internship-lausanne-228009) |
 | Adaptyv | Intern, Molecular Biology | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-54439) |
 | Adaptyv | Business Operations (Intern / Working Student) | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-347454) |
+| Adaptyv | Business Operations (Intern / Working Student) | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-471383) |
 | Airbnb | Brand Marketing Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
 | Airbnb | Communications Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
 | Airbnb | Marketing & CRM Intern, Experiences | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
@@ -66,9 +67,8 @@ flowchart LR
 | Artefact | Accounting Intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefact/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-490611) |
 | Artefact | AI Applied Engineer Intern | Lausanne, Vaud; Zürich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884) |
 | Artefactjobs | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137) |
-| Artefactlinkedin | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-276398) |
 
-*Showing 25 of 531 open listings. Browse & filter all 543 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 542 open listings. Browse & filter all 554 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
