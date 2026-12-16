@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T10:40:51.287116+00:00",
+  "generated_at": "2026-12-16T20:38:24.761560+00:00",
   "as_of_date": "2026-12-16",
-  "total": 554,
-  "open_count": 542,
+  "total": 561,
+  "open_count": 549,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 535,
+    "Rolling": 542,
     "TBD": 7
   },
   "opportunities": [
@@ -7208,6 +7208,97 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-16",
       "Application Link": "https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-471383",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "Indirect Procurement Intern",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Amsterdam, NH",
+      "Country": "Netherlands",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Enpal",
+      "Role/Title": "Venture Engineering Intern (f/m/x)",
+      "Industry": "Sales",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Enpal",
+      "Role/Title": "Low Code Engineering Intern (f/m/x)",
+      "Industry": "Sales",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/enpal/low-code-engineering-intern-berlin-454281",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Artefactlinkedin",
+      "Role/Title": "Intern - Digital Art Director - Paris",
+      "Industry": "Studio",
+      "Location": "9th arrondissement of Paris, 75009, Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/intern-digital-art-director-paris-9th-arrondissement-of-paris-75009-paris-213158",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "INUIKII AG",
+      "Role/Title": "Graphic Design Intern (80-100%)",
+      "Industry": "Graphic Arts and Communication Design",
+      "Location": "Zürich",
+      "Country": "Zürich",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/inuikii-ag/graphic-design-intern-80-100-zurich-355631",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "GOWAGO AG",
+      "Role/Title": "Remarketing Intern (French Speaking)",
+      "Industry": "Customer Service",
+      "Location": "Rümlang",
+      "Country": "Rümlang",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/gowago-ag/remarketing-intern-french-speaking-rumlang-135451",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Pluxbox BV",
+      "Role/Title": "Web developer intern",
+      "Industry": "Web Development",
+      "Location": "Hilversum",
+      "Country": "Hilversum",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
