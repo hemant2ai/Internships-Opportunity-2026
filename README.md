@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-16 (UTC)
-- **Total Tracked:** 561 opportunities across **43** regions/countries
-- **Open / Accepting Applications:** 549 (`0` dated active, `542` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 534 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-17 (UTC)
+- **Total Tracked:** 564 opportunities across **43** regions/countries
+- **Open / Accepting Applications:** 552 (`0` dated active, `545` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 537 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | Artefact | AI Applied Engineer Intern | Lausanne, Vaud; Zürich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884) |
 | Artefactjobs | Accounting intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefactjobs/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-247137) |
 
-*Showing 25 of 549 open listings. Browse & filter all 561 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 552 open listings. Browse & filter all 564 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---

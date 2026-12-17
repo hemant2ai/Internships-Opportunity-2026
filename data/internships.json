@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T20:38:24.761560+00:00",
-  "as_of_date": "2026-12-16",
-  "total": 561,
-  "open_count": 549,
+  "generated_at": "2026-12-17T04:00:32.589353+00:00",
+  "as_of_date": "2026-12-17",
+  "total": 564,
+  "open_count": 552,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 542,
+    "Rolling": 545,
     "TBD": 7
   },
   "opportunities": [
@@ -7299,6 +7299,45 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-16",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/web-developer-intern-hilversum-438175",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Newark, CA",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "Intern, IT Strategy Analyst, Summer 2027",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Newark, CA",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-16",
+      "Application Link": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "FINN",
+      "Role/Title": "Support Operations Intern – Automation & AI (m/w/d)",
+      "Industry": "Customer Service",
+      "Location": "Munich",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-17",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/finn/support-operations-intern-automation-ai-munich-118439",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
