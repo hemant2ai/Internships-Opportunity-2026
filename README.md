@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-12-17 (UTC)
-- **Total Tracked:** 574 opportunities across **43** regions/countries
-- **Open / Accepting Applications:** 562 (`0` dated active, `555` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 547 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 589 opportunities across **45** regions/countries
+- **Open / Accepting Applications:** 577 (`0` dated active, `570` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 562 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -65,10 +65,10 @@ flowchart LR
 | Amazon Web Services | Marketing Specialist Intern | Singapore | Onsite | Rolling | `Rolling` | Curated | [Apply](https://amazon.jobs) |
 | Amperecloud GmbH | Founder’s Associate Intern (m/w/d) | Berlin | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682) |
 | ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
-| Artefact | Accounting Intern - Paris | 9th arrondissement of Paris, 75009, Paris | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.fr/jobs/companies/artefact/accounting-intern-paris-9th-arrondissement-of-paris-75009-paris-490611) |
-| Artefact | AI Applied Engineer Intern | Lausanne, Vaud; Zürich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884) |
+| Arctory | Entrepreneur in Residence – Customer Success Internship (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666) |
+| Arctory | Entrepreneur in Residence – Marketing & Events Internship (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-marketing-events-internship-munich-336470) |
 
-*Showing 25 of 562 open listings. Browse & filter all 574 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 577 open listings. Browse & filter all 589 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
