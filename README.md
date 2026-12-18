@@ -15,9 +15,9 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 
 <!-- LIVE_STATS:START -->
 - **Last Synced:** 2026-12-18 (UTC)
-- **Total Tracked:** 595 opportunities across **45** regions/countries
-- **Open / Accepting Applications:** 583 (`0` dated active, `576` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 568 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Total Tracked:** 604 opportunities across **45** regions/countries
+- **Open / Accepting Applications:** 592 (`0` dated active, `585` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 577 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -68,7 +68,7 @@ flowchart LR
 | ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
 | Arctory | Entrepreneur in Residence – Customer Success Internship (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666) |
 
-*Showing 25 of 583 open listings. Browse & filter all 595 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 592 open listings. Browse & filter all 604 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
