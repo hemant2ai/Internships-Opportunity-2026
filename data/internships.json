@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T21:39:39.689388+00:00",
-  "as_of_date": "2026-12-17",
-  "total": 589,
-  "open_count": 577,
+  "generated_at": "2026-12-18T03:24:05.613850+00:00",
+  "as_of_date": "2026-12-18",
+  "total": 595,
+  "open_count": 583,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 570,
+    "Rolling": 576,
     "TBD": 7
   },
   "opportunities": [
@@ -7663,6 +7663,84 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-17",
       "Application Link": "https://www.arbeitnow.nl/jobs/companies/pluxbox-bv/digital-visual-designer-intern-hilversum-398267",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Pika",
+      "Role/Title": "Growth Analytics Intern, Applied AI",
+      "Industry": "Generative Video AI",
+      "Location": "Palo Alto HQ",
+      "Country": "Palo Alto HQ",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
+      "Status": "Rolling",
+      "Source": "Live: Ashby"
+    },
+    {
+      "Organization": "Buena",
+      "Role/Title": "Talent Partner Internship (m/f/d)",
+      "Industry": "People",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-17",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/buena/talent-partner-internship-berlin-274446",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Scoreplay",
+      "Role/Title": "Forward Deployed Engineer - Intern (Paris)",
+      "Industry": "Customer Success",
+      "Location": "Paris office",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/scoreplay/forward-deployed-engineer-intern-paris-318771",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Skydio",
+      "Role/Title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
+      "Industry": "R&D",
+      "Location": "Zurich, Switzerland",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-reinforcement-learning-2027-zurich-373150",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Skydio",
+      "Role/Title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
+      "Industry": "R&D",
+      "Location": "Zurich, Switzerland",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Adaptyv",
+      "Role/Title": "Intern, Molecular Biology",
+      "Industry": "Biology",
+      "Location": "Lausanne",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-17",
+      "Application Link": "https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-467999",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }

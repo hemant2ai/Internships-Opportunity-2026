@@ -14,10 +14,10 @@ A **centralized, auto-synced platform** where anyone can search, filter, and app
 ## 📊 Live Snapshot
 
 <!-- LIVE_STATS:START -->
-- **Last Synced:** 2026-12-17 (UTC)
-- **Total Tracked:** 589 opportunities across **45** regions/countries
-- **Open / Accepting Applications:** 577 (`0` dated active, `570` rolling, `7` TBD)
-- **Live-Synced Feed Entries:** 562 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
+- **Last Synced:** 2026-12-18 (UTC)
+- **Total Tracked:** 595 opportunities across **45** regions/countries
+- **Open / Accepting Applications:** 583 (`0` dated active, `576` rolling, `7` TBD)
+- **Live-Synced Feed Entries:** 568 (auto-updated via Greenhouse, Lever, Ashby & Arbeitnow public APIs)
 <!-- LIVE_STATS:END -->
 
 ---
@@ -46,6 +46,7 @@ flowchart LR
 | Adaptyv | Intern, Molecular Biology | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-54439) |
 | Adaptyv | Business Operations (Intern / Working Student) | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-347454) |
 | Adaptyv | Business Operations (Intern / Working Student) | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/business-operations-intern-working-student-lausanne-471383) |
+| Adaptyv | Intern, Molecular Biology | Lausanne | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-467999) |
 | Airbnb | Brand Marketing Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376045?gh_jid=8376045) |
 | Airbnb | Communications Intern, France | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) |
 | Airbnb | Marketing & CRM Intern, Experiences | Paris, France | Onsite | Rolling | `Rolling` | Live: Greenhouse | [Apply](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) |
@@ -66,9 +67,8 @@ flowchart LR
 | Amperecloud GmbH | Founder’s Associate Intern (m/w/d) | Berlin | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/founders-associate-intern-berlin-254682) |
 | ARCHIVE GmbH | Founder's Associate - Internship or Working Student  (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493) |
 | Arctory | Entrepreneur in Residence – Customer Success Internship (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666) |
-| Arctory | Entrepreneur in Residence – Marketing & Events Internship (m/w/d) | Munich | Onsite | Rolling | `Rolling` | Live: Arbeitnow | [Apply](https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-marketing-events-internship-munich-336470) |
 
-*Showing 25 of 577 open listings. Browse & filter all 589 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
+*Showing 25 of 583 open listings. Browse & filter all 595 entries in the [Interactive Web Portal](https://hemant2ai.github.io/Internships-Opportunity-2026/) or [`Internships.csv`](Internships.csv).*
 <!-- LIVE_TABLE:END -->
 
 ---
