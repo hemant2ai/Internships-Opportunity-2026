@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T17:10:53.542718+00:00",
+  "generated_at": "2026-12-18T21:27:49.368254+00:00",
   "as_of_date": "2026-12-18",
-  "total": 605,
-  "open_count": 593,
+  "total": 608,
+  "open_count": 596,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 586,
+    "Rolling": 589,
     "TBD": 7
   },
   "opportunities": [
@@ -7873,6 +7873,45 @@
       "Application Link": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
       "Status": "Rolling",
       "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "AME Intern - Tech Developmnent",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Phoenix, AZ",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Lucid Motors",
+      "Role/Title": "AME Intern - Vehicle ExT",
+      "Industry": "EV / Embedded Engineering",
+      "Location": "Phoenix, AZ",
+      "Country": "USA",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Psiquantum",
+      "Role/Title": "Intern, System Architecture",
+      "Industry": "3600 - Systems Architecture",
+      "Location": "Daresbury",
+      "Country": "Daresbury",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/psiquantum/intern-system-architecture-daresbury-48323",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
     }
   ]
 }
