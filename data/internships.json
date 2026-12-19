@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T03:18:11.228298+00:00",
+  "generated_at": "2026-12-19T11:16:34.007518+00:00",
   "as_of_date": "2026-12-19",
-  "total": 612,
-  "open_count": 600,
+  "total": 614,
+  "open_count": 602,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 593,
+    "Rolling": 595,
     "TBD": 7
   },
   "opportunities": [
@@ -7962,6 +7962,32 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-19",
       "Application Link": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Primion Technology GmbH",
+      "Role/Title": "Intern (m/f/d) Solution Management - AI & Emerging Technologies",
+      "Industry": "Product Management",
+      "Location": "Berlin, Berlin, Germany",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-19",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/intern-solution-management-ai-emerging-technologies-berlin-268111",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Withings",
+      "Role/Title": "Trade Marketing & Data Intern (F/H)",
+      "Industry": "Consumer Electronics",
+      "Location": "Issy-les-Moulineaux, France",
+      "Country": "France",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-19",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/withings/trade-marketing-data-intern-f-h-issy-les-moulineaux-170200",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
