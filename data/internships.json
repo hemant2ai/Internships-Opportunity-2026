@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T21:27:49.368254+00:00",
-  "as_of_date": "2026-12-18",
-  "total": 608,
-  "open_count": 596,
+  "generated_at": "2026-12-19T03:18:11.228298+00:00",
+  "as_of_date": "2026-12-19",
+  "total": 612,
+  "open_count": 600,
   "status_counts": {
     "Expired": 12,
-    "Rolling": 589,
+    "Rolling": 593,
     "TBD": 7
   },
   "opportunities": [
@@ -7910,6 +7910,58 @@
       "Deadline": "Rolling",
       "Posted Date": "2026-12-18",
       "Application Link": "https://www.arbeitnow.co.uk/jobs/companies/psiquantum/intern-system-architecture-daresbury-48323",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "Cloudflare",
+      "Role/Title": "Intern Program Manager (12 month contract)",
+      "Industry": "Cloud / Security",
+      "Location": "Hybrid",
+      "Country": "Global",
+      "Mode": "Hybrid",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Cloudflare",
+      "Role/Title": "Intern Program Manager (12 month contract)",
+      "Industry": "Cloud / Security",
+      "Location": "Hybrid",
+      "Country": "Global",
+      "Mode": "Hybrid",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-18",
+      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+      "Status": "Rolling",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Organization": "Liqid Lig",
+      "Role/Title": "Growth Management Intern (w/m/d)",
+      "Industry": "Revenue",
+      "Location": "Berlin",
+      "Country": "Germany",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-19",
+      "Application Link": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
+      "Status": "Rolling",
+      "Source": "Live: Arbeitnow"
+    },
+    {
+      "Organization": "MakiPeople",
+      "Role/Title": "Security Engineer - Final year Intern",
+      "Industry": "Tech",
+      "Location": "Paris",
+      "Country": "Europe",
+      "Mode": "Onsite",
+      "Deadline": "Rolling",
+      "Posted Date": "2026-12-19",
+      "Application Link": "https://www.arbeitnow.fr/jobs/companies/makipeople/security-engineer-final-year-intern-paris-130727",
       "Status": "Rolling",
       "Source": "Live: Arbeitnow"
     }
